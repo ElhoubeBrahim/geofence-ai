@@ -27,6 +27,7 @@ catalogs/                         Canonical provider catalogs
 libs/pyproject.toml               Python packaging and executable entry points
 libs/src/geofence_ai/             Importable library and CLI
 libs/tests/                       Python regression tests
+scripts/                          Catalog builder (build_catalogs.py)
 tests/fixtures/                   Policy regression corpus
 examples/                         User-facing JSON/YAML policies
 docs/                             Command reference and cloud coverage
@@ -44,6 +45,29 @@ Importing the library must not run commands or make network requests.
 
 `init` fetches the root `catalogs/` files from a repository commit. Publish reviewed catalog changes
 by committing and pushing them to the chosen repository revision before downloading that revision.
+
+## Refreshing catalogs
+
+`scripts/build_catalogs.py` rebuilds `catalogs/` from the official provider documentation and
+prints a Markdown report of added, removed and changed placements and processing boundary changes.
+
+```sh
+python scripts/build_catalogs.py --dry-run                     # report changes only
+python scripts/build_catalogs.py --cache-dir .catalog-sources  # rebuild, keeping fetched pages
+python scripts/build_catalogs.py --cache-dir .catalog-sources --offline  # replay saved pages
+```
+
+A provider file is rewritten only when its placements change or its evidence is at least five
+days old (`--refresh-after-days`). Builds that would remove more than 10% of a provider's
+placements are refused (`--max-removed`), since that usually means the documentation layout
+changed. Region-to-country maps and GCP partner model aliases live in
+`scripts/catalog_builder/{azure,aws,gcp}.py`; the report warns when they need new entries.
+
+The [catalog refresh workflow](.github/workflows/catalog-refresh.yml) runs daily and opens or
+updates one pull request on `automation/catalog-refresh`. Review processing boundary changes,
+especially rows marked **(wider)**, against the linked sources before merging. It can also be run
+manually, with an option to refresh evidence dates. For the workflow to open pull requests, enable
+"Allow GitHub Actions to create and approve pull requests" in the repository's Actions settings.
 
 Catalog changes need official source links, honest observation dates and explicit boundaries.
 Do not infer processing/storage residency from region names alone.

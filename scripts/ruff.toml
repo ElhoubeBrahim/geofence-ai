@@ -1,0 +1,4 @@
+extend = "../libs/pyproject.toml"
+
+[lint.isort]
+known-first-party = ["catalog_builder"]
