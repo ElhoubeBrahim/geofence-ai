@@ -1,5 +1,6 @@
 """Shared helpers for turning provider documentation into catalog placements."""
 
+import re
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -88,6 +89,8 @@ def supported(value: str) -> bool:
         ("supported" in low and "not-supported" not in low and "not supported" not in low)
         or "checkmark" in low
         or "legacy" in low
+        # AWS marks available models with a scheduled retirement as just "EOL: <date>".
+        or re.match(r"eol:\s*\d{4}-\d{2}-\d{2}", low) is not None
         or value == "✅"
     )
 

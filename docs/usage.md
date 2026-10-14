@@ -6,6 +6,7 @@ Use `init` to prepare a local catalog, `search` to discover models, and `check` 
 - [init](#init): download or update the catalog.
 - [search](#search): list models or discover processing matches.
 - [check](#check): evaluate selected models.
+- [models](#models): find the model IDs each cloud uses for a model.
 - [Policy files](#policy-files): define processing and storage rules in JSON or YAML.
 - [Reports](#reports): interpret results and exit codes.
 - [Catalog directories](#catalog-directories): use a custom cache or local dataset.
@@ -147,7 +148,7 @@ geofence check --policy FILE [--format FORMAT] [--catalog-dir DIRECTORY]
 
 | Option | Meaning | Default |
 | --- | --- | --- |
-| `--model MODEL_ID` | Exact model ID to evaluate. Repeat to select multiple models. | Required for inline rules. |
+| `--model MODEL_ID` | Shared model name (for example `claude-sonnet-4-5`) or exact cloud model ID. Repeat to select multiple models. | Required for inline rules. |
 | `--jurisdiction GEOGRAPHY` | Permitted processing country or country group. | Required for inline rules. |
 | `--cloud CLOUD` | Restrict candidates to `azure`, `aws` or `gcp`. Repeat to select multiple clouds. | All three clouds. |
 | `--storage GEOGRAPHY` | Also require storage within the specified boundary. | Storage is not checked. |
@@ -157,7 +158,8 @@ geofence check --policy FILE [--format FORMAT] [--catalog-dir DIRECTORY]
 | `--catalog-dir DIRECTORY` | Read a different local catalog. | [Default cache directory](#catalog-directories) |
 
 Use either a policy file or inline model/geography options, not both.
-Use `search` to find exact model IDs before checking them.
+A shared model name checks that model on every cloud that offers it; an exact cloud ID checks only
+that cloud's model. Use [`models`](#models) to look names up. Unknown names get suggestions.
 
 ### Examples
 
@@ -190,6 +192,28 @@ the overall check `UNKNOWN`. A missing model ID is unknown, not proof of unavail
 
 Unlike discovery, checking several models asks whether **each selected model** has a suitable
 placement, not whether any model in the catalog does.
+
+## models
+
+Show the model IDs each cloud uses for the same model, and how many placements each has.
+
+```sh
+geofence models [QUERY] [--cloud CLOUD] [--format FORMAT] [--catalog-dir DIRECTORY]
+```
+
+```console
+$ geofence models sonnet-4-5
+claude-sonnet-4-5 (anthropic)
+  aws    anthropic.claude-sonnet-4-5-20250929-v1:0  (53 placements)
+  gcp    claude-sonnet-4-5  (4 placements)
+  azure  not offered
+```
+
+Shared names come from the curated `catalogs/models.json`; IDs are matched only when a maintainer
+has confirmed they are the same model, never by name similarity. Models offered by only one cloud,
+or not yet confirmed, are listed under "Without a shared name" and are checked by exact ID.
+`search` also matches shared names, so `search claude-sonnet-4-5` finds the AWS placements too.
+Exit status is `1` when nothing matches.
 
 ## Policy files
 

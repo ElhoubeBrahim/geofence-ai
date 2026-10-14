@@ -1,7 +1,7 @@
 # Provider catalog notes
 
 The catalog mirrors the model/version, entry-region and deployment combinations listed in the
-official provider availability matrices. Evidence was checked on 2026-10-14. Each placement
+official provider availability matrices. Each placement
 contains source URLs and observation dates. Use `geofence init --refresh` to retrieve the
 maintained catalog, or read the [provider JSON files](../catalogs/) directly with
 `--catalog-dir ./catalogs`.
@@ -9,7 +9,7 @@ maintained catalog, or read the [provider JSON files](../catalogs/) directly wit
 | Cloud | Models | Placement coverage |
 | --- | ---: | --- |
 | Azure | 105 model IDs | Standard, provisioned-managed and batch deployment matrices; 5,274 placements. |
-| AWS | 141 model IDs | Bedrock Runtime and Mantle in-region, geographic and global inference options; 2,425 placements. |
+| AWS | 144 model IDs | Bedrock Runtime and Mantle in-region, geographic and global inference options; 2,525 placements. |
 | GCP | 97 model IDs | Google, partner and open-model global, multi-region and regional endpoints; 454 placements. |
 
 Catalog observation dates describe when documentation was checked, not a live deployment
@@ -39,7 +39,7 @@ have a global processing boundary. Runtime and Mantle availability are recorded 
 their model IDs or endpoint support differ. Legacy EOL dates are captured when the regional
 matrix exposes them.
 
-The consolidated matrix currently marks 39 geographic source/model rows as supported while the
+The consolidated matrix currently marks 44 geographic source/model rows as supported while the
 linked model cards omit a matching source-to-destination profile mapping. These rows are retained
 with deployment type `GEO` and an `unknown` processing boundary. They affect Nova Micro, selected
 Claude profiles (including GovCloud rows), GPT-5.4/5.5, Pegasus 1.5, Grok 4.6 and GLM 5.3.

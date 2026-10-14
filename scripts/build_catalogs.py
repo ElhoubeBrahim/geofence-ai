@@ -22,6 +22,7 @@ from pathlib import Path
 from geofence_ai import Catalog, Snapshot
 
 from catalog_builder import PROVIDERS
+from catalog_builder.aliases import review
 from catalog_builder.common import Context, Fetcher
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -115,7 +116,7 @@ def bullet_list(title: str, items: list[str]) -> list[str]:
     if not items:
         return []
     lines = [f"<details><summary>{title} ({len(items)})</summary>", ""]
-    lines += [f"- {item}" if item.startswith("`") else f"- `{item}`" for item in items[:LIST_LIMIT]]
+    lines += [f"- {item}" if "`" in item else f"- `{item}`" for item in items[:LIST_LIMIT]]
     if len(items) > LIST_LIMIT:
         lines.append(f"- … and {len(items) - LIST_LIMIT} more")
     return [*lines, "", "</details>", ""]
@@ -160,6 +161,7 @@ def build_provider(provider: str, args, fetcher: Fetcher, observed_at: str) -> d
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(text, encoding="utf-8")
     return {
+        "model_ids": {item["model_id"] for item in placements},
         "action": action,
         "before": old_count,
         "after": len(placements),
@@ -170,7 +172,34 @@ def build_provider(provider: str, args, fetcher: Fetcher, observed_at: str) -> d
     }
 
 
-def report(results: dict, observed_at: str, sources: int, dry_run: bool) -> str:
+def model_name_review(results: dict, output_dir: Path) -> list[str]:
+    """Report section for catalogs/models.json: stale mappings and suggested additions."""
+    models_path = output_dir / "models.json"
+    if not models_path.is_file():
+        return []
+    models = json.loads(models_path.read_text(encoding="utf-8"))["models"]
+    catalog_ids = {}
+    for provider in PROVIDERS:
+        result = results.get(provider, {})
+        if "model_ids" in result:
+            catalog_ids[provider] = result["model_ids"]
+        elif (output_dir / f"{provider}.json").is_file():
+            catalog = Catalog.load(output_dir / f"{provider}.json")
+            catalog_ids[provider] = {item.model_id for item in catalog.snapshot.placements}
+    stale, suggestions = review(models, catalog_ids)
+    if not stale and not suggestions:
+        return []
+    return [
+        "### Shared model names",
+        "",
+        "Not applied automatically: confirm each one and edit `catalogs/models.json`.",
+        "",
+        *bullet_list("Mappings to models no longer in the catalog", stale),
+        *bullet_list("Possible cross-cloud matches", suggestions),
+    ]
+
+
+def report(results: dict, observed_at: str, sources: int, dry_run: bool, output_dir: Path) -> str:
     lines = [
         "## Catalog refresh",
         "",
@@ -207,6 +236,7 @@ def report(results: dict, observed_at: str, sources: int, dry_run: bool) -> str:
             details += [f"> [!WARNING]\n> {warning}\n" for warning in result["warnings"]]
         if details:
             lines += [f"### {provider}", "", *details]
+    lines += model_name_review(results, output_dir)
     lines.append(
         "Review boundary changes against the linked sources before merging. "
         "Rows marked **(wider)** allow processing in more places than before."
@@ -225,7 +255,7 @@ def main(argv: list[str] | None = None) -> int:
             results[provider] = build_provider(provider, args, fetcher, observed_at)
         except Exception as error:  # report every provider, then fail
             results[provider] = {"error": f"{type(error).__name__}: {error}"}
-    summary = report(results, observed_at, len(fetcher.pages), args.dry_run)
+    summary = report(results, observed_at, len(fetcher.pages), args.dry_run, args.output_dir)
     print(summary)
     if args.summary:
         args.summary.write_text(summary, encoding="utf-8")
