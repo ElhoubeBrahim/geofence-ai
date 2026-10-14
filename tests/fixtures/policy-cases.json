@@ -1,0 +1,44 @@
+{
+  "now": "2026-10-14T12:00:00Z",
+  "placement": {
+    "id": "aws/eu-west-1/example-model/regional",
+    "provider": "aws",
+    "model_id": "example-model",
+    "source_region": "eu-west-1",
+    "deployment_type": "regional",
+    "availability": "listed",
+    "processing": { "scope": "region", "countries": ["IE"] },
+    "evidence": [
+      {
+        "kind": "availability",
+        "source": "https://example.com/availability",
+        "observed_at": "2026-10-14T00:00:00Z",
+        "description": "Synthetic availability fixture"
+      },
+      {
+        "kind": "processing",
+        "source": "https://example.com/processing",
+        "observed_at": "2026-10-14T00:00:00Z",
+        "description": "Synthetic processing fixture"
+      }
+    ]
+  },
+  "cases": [
+    { "name": "regional EU", "jurisdiction": "EU", "placement": {}, "expected": "ALLOWED" },
+    { "name": "wrong country", "jurisdiction": "CA", "placement": {}, "expected": "BLOCKED" },
+    { "name": "global processing", "jurisdiction": "EU", "placement": { "processing": { "scope": "global" } }, "expected": "BLOCKED" },
+    { "name": "global permitted", "jurisdiction": "GLOBAL", "placement": { "processing": { "scope": "global" } }, "expected": "ALLOWED" },
+    { "name": "unknown boundary", "jurisdiction": "EU", "placement": { "processing": {} }, "expected": "UNKNOWN" },
+    { "name": "empty countries", "jurisdiction": "EU", "placement": { "processing": { "scope": "region" } }, "expected": "UNKNOWN" },
+    { "name": "missing evidence", "jurisdiction": "EU", "placement": { "evidence": [] }, "expected": "UNKNOWN" },
+    { "name": "unknown availability", "jurisdiction": "EU", "placement": { "availability": "unknown" }, "expected": "UNKNOWN" },
+    { "name": "unavailable", "jurisdiction": "EU", "placement": { "availability": "unavailable" }, "expected": "BLOCKED" },
+    { "name": "retired", "jurisdiction": "EU", "placement": { "retirement_at": "2026-10-01T00:00:00Z" }, "expected": "BLOCKED" },
+    { "name": "non-EU destination in EU profile", "jurisdiction": "EU", "placement": { "processing": { "scope": "geography", "countries": ["IE", "CH"] } }, "expected": "BLOCKED" },
+    { "name": "EEA permits Norway", "jurisdiction": "EEA", "placement": { "processing": { "scope": "region", "countries": ["NO"] } }, "expected": "ALLOWED" },
+    { "name": "provider excluded", "jurisdiction": "EU", "placement": {}, "policy": { "providers": ["azure"] }, "expected": "BLOCKED" },
+    { "name": "storage required but unknown", "jurisdiction": "EU", "placement": {}, "policy": { "storage": { "scope": "geography", "countries": ["IE"] } }, "expected": "UNKNOWN" },
+    { "name": "stale observation", "jurisdiction": "EU", "placement": {}, "observed_at": "2026-09-01T00:00:00Z", "expected": "UNKNOWN" },
+    { "name": "future observation", "jurisdiction": "EU", "placement": {}, "observed_at": "2026-10-15T00:00:00Z", "expected": "UNKNOWN" }
+  ]
+}

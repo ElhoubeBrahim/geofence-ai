@@ -1,0 +1,156 @@
+import json
+from datetime import UTC, datetime
+from pathlib import Path
+
+import pytest
+import yaml
+
+from geofence_ai import Catalog, Policy, discovery_report, jurisdiction, report
+from geofence_ai.cli import main, run
+
+NOW = datetime(2026, 10, 14, 12, tzinfo=UTC)
+CATALOGS = Path(__file__).resolve().parents[2] / "catalogs"
+
+
+@pytest.fixture(autouse=True)
+def local_catalog(monkeypatch):
+    monkeypatch.setattr("geofence_ai.cli.default_catalog_dir", lambda: CATALOGS)
+
+
+@pytest.mark.parametrize("provider", ["azure", "aws", "gcp"])
+def test_root_catalog_has_sourced_placements(provider):
+    placements = Catalog.load_directory(CATALOGS).search(provider=provider)
+    assert placements
+    assert all(item.evidence for item in placements)
+    assert all(item.availability == "listed" for item in placements)
+
+
+@pytest.mark.parametrize("output", ["json", "yaml", "text"])
+def test_cli_policy_and_formats(tmp_path, capsys, monkeypatch, output):
+    monkeypatch.setattr(
+        "geofence_ai.cli.report", lambda catalog, policy: report(catalog, policy, now=NOW)
+    )
+    path = tmp_path / "policy.yaml"
+    path.write_text("providers: [gcp]\nmodels: [gemini-3.8-flash]\nprocessing: EU\n")
+    assert run(["check", "--policy", str(path), "--format", output]) == 0
+    rendered = capsys.readouterr().out
+    if output == "text":
+        assert "ALLOWED" in rendered
+        assert "checked" in rendered
+    else:
+        value = json.loads(rendered) if output == "json" else yaml.safe_load(rendered)
+        assert value["status"] == "ALLOWED"
+        assert value["results"]
+        assert value["policy"]["providers"] == ["gcp"]
+
+
+def test_unknown_model_is_not_unavailable(capsys):
+    assert run(["check", "--cloud", "aws", "--model", "not-in-catalog",
+                "--jurisdiction", "EU", "--format", "json"]) == 3
+    value = json.loads(capsys.readouterr().out)
+    assert value["missing_models"] == ["not-in-catalog"]
+    assert not value["results"]
+
+
+def test_storage_is_not_inferred_and_stale_catalog_is_unknown():
+    catalog = Catalog.load_directory(CATALOGS)
+    policy = Policy(models=("gemini-2.5-flash",), providers=("gcp",),
+                    processing=jurisdiction("EU"), storage=jurisdiction("EU"))
+    assert report(catalog, policy, now=NOW)["status"] == "UNKNOWN"
+    assert report(catalog, policy.model_copy(update={"storage": None}),
+                  now=datetime(2026, 11, 14, tzinfo=UTC))["status"] == "UNKNOWN"
+
+
+def test_azure_only_lists_supported_modes():
+    placements = Catalog.load_directory(CATALOGS).search("gpt-5", provider="azure")
+    assert not any(item.deployment_type == "Standard" for item in placements)
+    assert any(item.deployment_type == "GlobalStandard" for item in placements)
+
+
+def test_all_requested_models_need_a_candidate():
+    policy = Policy(models=("gemini-2.5-flash", "absent"), providers=("gcp",),
+                    processing=jurisdiction("EU"))
+    assert report(Catalog.load_directory(CATALOGS), policy, now=NOW)["status"] == "UNKNOWN"
+
+
+def test_invalid_input_has_no_report_on_stdout(monkeypatch, capsys):
+    monkeypatch.setattr("sys.argv", ["geofence", "check", "--model", "gpt-5"])
+    with pytest.raises(SystemExit) as error:
+        main()
+    assert error.value.code == 1
+    assert not capsys.readouterr().out
+
+
+def test_policy_cannot_be_combined_with_flags(tmp_path):
+    path = tmp_path / "policy.json"
+    path.write_text('{}')
+    with pytest.raises(ValueError, match="not both"):
+        run(["check", "--policy", str(path), "--model", "gpt-5"])
+
+
+def test_processing_discovery_not_entry_region():
+    policy = Policy(processing=jurisdiction("SG"))
+    evaluations = Catalog.load_directory(CATALOGS).discover(policy, now=NOW)
+    allowed = [item.placement for item in evaluations if item.decision.status == "ALLOWED"]
+    assert allowed
+    assert all(item.processing.countries == ("SG",) for item in allowed)
+    singapore_entries = [item for item in evaluations
+                         if item.placement.source_region in ("southeastasia", "ap-southeast-1")]
+    assert singapore_entries
+    assert all(item.decision.status != "ALLOWED" for item in singapore_entries)
+
+
+@pytest.mark.parametrize("output", ["json", "yaml", "text"])
+def test_discovery_cli_formats(capsys, monkeypatch, output):
+    monkeypatch.setattr(
+        "geofence_ai.cli.discovery_report",
+        lambda catalog, policy, query: discovery_report(catalog, policy, query, now=NOW),
+    )
+    assert run(["search", "--jurisdiction", "SG", "--format", output]) == 0
+    rendered = capsys.readouterr().out
+    if output == "text":
+        assert "entry=asia-southeast1" in rendered
+        assert "processing=region SG" in rendered
+        assert "Unresolved (not confirmed matches)" in rendered
+    else:
+        value = json.loads(rendered) if output == "json" else yaml.safe_load(rendered)
+        assert value["geography_basis"] == "processing"
+        assert value["policy"]["models"] == []
+        assert value["policy"]["providers"] == ["azure", "aws", "gcp"]
+        assert [(item["provider"], item["model_id"]) for item in value["matches"]] == [
+            ("gcp", "gemini-2.5-flash"),
+        ]
+        assert value["unknown"]
+        assert value["excluded"]
+
+
+def test_discovery_policy_without_models(tmp_path, capsys, monkeypatch):
+    monkeypatch.setattr(
+        "geofence_ai.cli.discovery_report",
+        lambda catalog, policy, query: discovery_report(catalog, policy, query, now=NOW),
+    )
+    path = tmp_path / "discovery.yaml"
+    path.write_text("providers: [gcp]\nprocessing: SG\n")
+    assert run(["search", "--policy", str(path), "--format", "json"]) == 0
+    data = json.loads(capsys.readouterr().out)
+    assert all(group["provider"] == "gcp" for section in ("matches", "unknown", "excluded")
+               for group in data[section])
+
+
+def test_discovery_unknown_stale_and_query_filters():
+    catalog = Catalog.load_directory(CATALOGS)
+    policy = Policy(processing=jurisdiction("SG"), providers=("aws", "gcp"))
+    missing = discovery_report(catalog, policy, "absent", now=NOW)
+    assert missing["status"] == "UNKNOWN"
+    assert not missing["matches"]
+    stale = discovery_report(catalog, policy, now=datetime(2026, 11, 14, tzinfo=UTC))
+    assert stale["status"] == "UNKNOWN"
+    assert not stale["matches"]
+    gemini = discovery_report(catalog, policy, "GEMINI", now=NOW)
+    assert all(group["provider"] == "gcp" for section in ("matches", "unknown", "excluded")
+               for group in gemini[section])
+
+
+def test_search_rejects_unapplied_geography_options():
+    with pytest.raises(ValueError, match="require --jurisdiction"):
+        run(["search", "--storage", "SG"])
