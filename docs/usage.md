@@ -193,6 +193,10 @@ the overall check `UNKNOWN`. A missing model ID is unknown, not proof of unavail
 Unlike discovery, checking several models asks whether **each selected model** has a suitable
 placement, not whether any model in the catalog does.
 
+Text output shows allowed placements first, in full, with their sources. Unresolved and blocked
+placements follow as one summary line per cloud model with their combined reasons. JSON and YAML
+contain every placement in full. See [how decisions are made](decisions.md) for the rules.
+
 ## models
 
 Show the model IDs each cloud uses for the same model, and how many placements each has.
@@ -350,4 +354,5 @@ catalog prepared with `init` or selected with `--catalog-dir`.
 
 The evaluator checks supplied country rules, not which laws apply or whether a workload is legally
 compliant. It does not enforce geography or verify runtime routing.
-See [provider catalog notes](providers.md) before relying on a result.
+See [how decisions are made](decisions.md) and [provider catalog notes](providers.md) before
+relying on a result.

@@ -6,6 +6,7 @@ import pytest
 import yaml
 
 from geofence_ai import Catalog, Policy, discovery_report, jurisdiction, report
+from geofence_ai.report import text_report
 from geofence_ai.cli import main, run
 from geofence_ai.constants import EU_COUNTRIES
 
@@ -82,6 +83,21 @@ def test_cli_policy_and_formats(tmp_path, capsys, monkeypatch, output):
         assert value["status"] == "ALLOWED"
         assert value["results"]
         assert value["policy"]["providers"] == ["gcp"]
+
+
+def test_check_text_lists_allowed_first_and_summarizes_the_rest():
+    catalog = Catalog.load_directory(CATALOGS)
+    policy = Policy(models=("claude-sonnet-4-5",), processing=jurisdiction("EU"))
+    rendered = text_report(report(catalog, policy, now=NOW))
+    allowed = rendered.index("\nAllowed:")
+    unresolved = rendered.index("\nUnresolved (not confirmed matches):")
+    blocked = rendered.index("\nBlocked by policy:")
+    assert allowed < unresolved < blocked
+    # Only allowed placements are shown in full; the others are one line per cloud model.
+    assert "\nBLOCKED " not in rendered
+    assert "\nALLOWED " in rendered[allowed:unresolved]
+    for line in rendered[unresolved:].splitlines():
+        assert line.count("Processing may occur outside policy") <= 1
 
 
 def test_unknown_model_is_not_unavailable(capsys):

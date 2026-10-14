@@ -1,3 +1,4 @@
+from collections.abc import Iterable
 from datetime import UTC, datetime
 from typing import Any
 
@@ -87,6 +88,23 @@ def report(catalog: Catalog, policy: Policy, *, now: datetime | None = None) -> 
     }
 
 
+def _merge_reasons(reasons: Iterable[str], limit: int = 12) -> list[str]:
+    """Distinct reasons, with "...outside policy: X, Y" variants folded into one country list."""
+    plain: set[str] = set()
+    outside: dict[str, set[str]] = {}
+    for reason in reasons:
+        prefix, separator, countries = reason.partition(" outside policy: ")
+        if separator:
+            outside.setdefault(prefix, set()).update(countries.split(", "))
+        else:
+            plain.add(reason)
+    for prefix, countries in outside.items():
+        shown = sorted(countries)
+        more = f" (+{len(shown) - limit} more)" if len(shown) > limit else ""
+        plain.add(f"{prefix} outside policy: {', '.join(shown[:limit])}{more}")
+    return sorted(plain)
+
+
 def text_report(value: dict[str, Any]) -> str:
     policy = value["policy"]
     lines = [
@@ -115,7 +133,12 @@ def text_report(value: dict[str, Any]) -> str:
             f"UNKNOWN {model}: no entry in the selected clouds"
             + (f" (did you mean {', '.join(hint)}?)" if hint else "")
         )
+    # Allowed placements are the answer, so they come first in full; the rest are summarized.
+    by_status: dict[str, list[dict[str, Any]]] = {"ALLOWED": [], "UNKNOWN": [], "BLOCKED": []}
     for result in value["results"]:
+        by_status[result["decision"]["status"]].append(result)
+    lines.append(f"\nAllowed: {value['summary']['ALLOWED']} placements")
+    for result in by_status["ALLOWED"]:
         placement, decision = result["placement"], result["decision"]
         lines.append(
             f"\n{decision['status']} {placement['provider']} {placement['model_id']} "
@@ -131,6 +154,19 @@ def text_report(value: dict[str, Any]) -> str:
             f"  {e['kind']}: {e['source']} (checked {e['observed_at']})"
             for e in decision["evidence"]
         )
+    for status, title in (
+        ("UNKNOWN", "Unresolved (not confirmed matches)"),
+        ("BLOCKED", "Blocked by policy"),
+    ):
+        lines.append(f"\n{title}: {value['summary'][status]} placements")
+        groups: dict[tuple[str, str], list[dict[str, Any]]] = {}
+        for result in by_status[status]:
+            placement = result["placement"]
+            groups.setdefault((placement["provider"], placement["model_id"]), []).append(result)
+        for (provider, model_id), items in groups.items():
+            reasons = _merge_reasons(r for item in items for r in item["decision"]["reasons"])
+            lines.append(f"  {provider} {model_id}: {len(items)} placements; " + "; ".join(reasons))
+    lines.append("JSON/YAML include full unresolved and blocked placement details.")
     return "\n".join(lines)
 
 
