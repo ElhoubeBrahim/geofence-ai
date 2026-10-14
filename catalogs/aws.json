@@ -1,0 +1,1007 @@
+{
+  "schema_version": 1,
+  "placements": [
+    {
+      "id": "aws/ap-east-2/amazon.nova-pro-v1:0/apac.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-east-2",
+      "deployment_type": "apac.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AU",
+          "ID",
+          "IN",
+          "JP",
+          "KR",
+          "SG",
+          "TW"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: ap-east-2, ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-south-2, ap-southeast-1, ap-southeast-2, ap-southeast-3, ap-southeast-4. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/ap-northeast-1/amazon.nova-pro-v1:0/apac.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-northeast-1",
+      "deployment_type": "apac.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AU",
+          "IN",
+          "JP",
+          "KR",
+          "SG"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-southeast-1, ap-southeast-2. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/ap-northeast-2/amazon.nova-pro-v1:0/apac.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-northeast-2",
+      "deployment_type": "apac.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AU",
+          "IN",
+          "JP",
+          "KR",
+          "SG"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-southeast-1, ap-southeast-2. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/ap-south-1/amazon.nova-pro-v1:0/apac.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-south-1",
+      "deployment_type": "apac.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AU",
+          "IN",
+          "JP",
+          "KR",
+          "SG"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-southeast-1, ap-southeast-2. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/ap-southeast-1/amazon.nova-pro-v1:0/apac.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-southeast-1",
+      "deployment_type": "apac.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AU",
+          "IN",
+          "JP",
+          "KR",
+          "SG"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-southeast-1, ap-southeast-2. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/ap-southeast-2/amazon.nova-pro-v1:0/apac.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-southeast-2",
+      "deployment_type": "apac.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AU",
+          "IN",
+          "JP",
+          "KR",
+          "SG"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-southeast-1, ap-southeast-2. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/ap-southeast-2/amazon.nova-pro-v1:0/ON_DEMAND",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-southeast-2",
+      "deployment_type": "ON_DEMAND",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "AU"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "In-Region inference processes requests in the selected region."
+        }
+      ]
+    },
+    {
+      "id": "aws/ap-southeast-3/amazon.nova-pro-v1:0/apac.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-southeast-3",
+      "deployment_type": "apac.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AU",
+          "ID",
+          "IN",
+          "JP",
+          "KR",
+          "SG"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-south-2, ap-southeast-1, ap-southeast-2, ap-southeast-3, ap-southeast-4. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/ap-southeast-3/amazon.nova-pro-v1:0/ON_DEMAND",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-southeast-3",
+      "deployment_type": "ON_DEMAND",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "ID"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "In-Region inference processes requests in the selected region."
+        }
+      ]
+    },
+    {
+      "id": "aws/ap-southeast-4/amazon.nova-pro-v1:0/apac.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-southeast-4",
+      "deployment_type": "apac.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AU",
+          "IN",
+          "JP",
+          "KR",
+          "SG"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-south-2, ap-southeast-1, ap-southeast-2, ap-southeast-4. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/ap-southeast-5/amazon.nova-pro-v1:0/apac.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-southeast-5",
+      "deployment_type": "apac.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AU",
+          "ID",
+          "IN",
+          "JP",
+          "KR",
+          "MY",
+          "SG"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-south-2, ap-southeast-1, ap-southeast-2, ap-southeast-3, ap-southeast-4, ap-southeast-5. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/ap-southeast-7/amazon.nova-pro-v1:0/apac.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "ap-southeast-7",
+      "deployment_type": "apac.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AU",
+          "ID",
+          "IN",
+          "JP",
+          "KR",
+          "SG",
+          "TH"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-south-2, ap-southeast-1, ap-southeast-2, ap-southeast-3, ap-southeast-4, ap-southeast-7. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/eu-central-1/amazon.nova-pro-v1:0/eu.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "eu-central-1",
+      "deployment_type": "eu.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "DE",
+          "FR",
+          "IE",
+          "SE"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: eu-central-1, eu-north-1, eu-west-1, eu-west-3. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/eu-north-1/amazon.nova-pro-v1:0/eu.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "eu-north-1",
+      "deployment_type": "eu.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "DE",
+          "FR",
+          "IE",
+          "SE"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: eu-central-1, eu-north-1, eu-west-1, eu-west-3. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/eu-south-1/amazon.nova-pro-v1:0/eu.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "eu-south-1",
+      "deployment_type": "eu.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "DE",
+          "FR",
+          "IE",
+          "IT",
+          "SE"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-3. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/eu-south-2/amazon.nova-pro-v1:0/eu.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "eu-south-2",
+      "deployment_type": "eu.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "DE",
+          "ES",
+          "FR",
+          "IE",
+          "SE"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: eu-central-1, eu-north-1, eu-south-2, eu-west-1, eu-west-3. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/eu-west-1/amazon.nova-pro-v1:0/eu.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "eu-west-1",
+      "deployment_type": "eu.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "DE",
+          "FR",
+          "IE",
+          "SE"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: eu-central-1, eu-north-1, eu-west-1, eu-west-3. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/eu-west-2/amazon.nova-pro-v1:0/ON_DEMAND",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "eu-west-2",
+      "deployment_type": "ON_DEMAND",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "GB"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "In-Region inference processes requests in the selected region."
+        }
+      ]
+    },
+    {
+      "id": "aws/eu-west-3/amazon.nova-pro-v1:0/eu.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "eu-west-3",
+      "deployment_type": "eu.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "DE",
+          "FR",
+          "IE",
+          "SE"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: eu-central-1, eu-north-1, eu-west-1, eu-west-3. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/il-central-1/amazon.nova-pro-v1:0/eu.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "il-central-1",
+      "deployment_type": "eu.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "DE",
+          "FR",
+          "IE",
+          "IL",
+          "IT",
+          "SE"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-3, il-central-1. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/me-central-1/amazon.nova-pro-v1:0/apac.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "me-central-1",
+      "deployment_type": "apac.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AE",
+          "AU",
+          "ID",
+          "IN",
+          "JP",
+          "KR",
+          "SG"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-south-2, ap-southeast-1, ap-southeast-2, ap-southeast-3, ap-southeast-4, me-central-1. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/me-central-1/amazon.nova-pro-v1:0/ON_DEMAND",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "me-central-1",
+      "deployment_type": "ON_DEMAND",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "AE"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "In-Region inference processes requests in the selected region."
+        }
+      ]
+    },
+    {
+      "id": "aws/us-east-1/amazon.nova-pro-v1:0/ON_DEMAND",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "us-east-1",
+      "deployment_type": "ON_DEMAND",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "In-Region inference processes requests in the selected region."
+        }
+      ]
+    },
+    {
+      "id": "aws/us-east-1/amazon.nova-pro-v1:0/us.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "us-east-1",
+      "deployment_type": "us.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: us-east-1, us-east-2, us-west-2. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/us-east-2/amazon.nova-pro-v1:0/us.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "us-east-2",
+      "deployment_type": "us.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: us-east-1, us-east-2, us-west-2. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/us-gov-west-1/amazon.nova-pro-v1:0/ON_DEMAND",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "us-gov-west-1",
+      "deployment_type": "ON_DEMAND",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "In-Region inference processes requests in the selected region."
+        }
+      ]
+    },
+    {
+      "id": "aws/us-west-1/amazon.nova-pro-v1:0/us.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "us-west-1",
+      "deployment_type": "us.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: us-east-1, us-east-2, us-west-1, us-west-2. All destinations are included, regardless of profile name."
+        }
+      ]
+    },
+    {
+      "id": "aws/us-west-2/amazon.nova-pro-v1:0/us.amazon.nova-pro-v1:0",
+      "provider": "aws",
+      "model_id": "amazon.nova-pro-v1:0",
+      "model_version": null,
+      "source_region": "us-west-2",
+      "deployment_type": "us.amazon.nova-pro-v1:0",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.html",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Documented profile destinations: us-east-1, us-east-2, us-west-2. All destinations are included, regardless of profile name."
+        }
+      ]
+    }
+  ]
+}

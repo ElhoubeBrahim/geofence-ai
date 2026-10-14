@@ -1,0 +1,1570 @@
+{
+  "schema_version": 1,
+  "placements": [
+    {
+      "id": "gcp/asia-northeast1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "asia-northeast1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/asia-northeast1/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "asia-northeast1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/asia-northeast3/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "asia-northeast3",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/asia-south1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "asia-south1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/asia-southeast1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "asia-southeast1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "SG"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Model-specific processing commitment; where context-size variants differ, only their shared guarantees are represented."
+        }
+      ]
+    },
+    {
+      "id": "gcp/australia-southeast1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "australia-southeast1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/eu/gemini-3.8-flash/multi-region-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-3.8-flash",
+      "model_version": null,
+      "source_region": "eu",
+      "deployment_type": "multi-region-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IT",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:54:00Z",
+          "description": "Public documentation lists this model and endpoint."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency",
+          "observed_at": "2026-10-14T10:54:00Z",
+          "description": "Model-specific residency table documents this processing boundary; global endpoints have no geographic restriction."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-central2/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "europe-central2",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-central2/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "europe-central2",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-central2/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "europe-central2",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-north1/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "europe-north1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-north1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "europe-north1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-north1/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "europe-north1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-southwest1/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "europe-southwest1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-southwest1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "europe-southwest1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-southwest1/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "europe-southwest1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west1/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "europe-west1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "europe-west1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west1/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "europe-west1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west2/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "europe-west2",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west3/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "europe-west3",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west4/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "europe-west4",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west4/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "europe-west4",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west4/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "europe-west4",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west8/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "europe-west8",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west8/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "europe-west8",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west8/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "europe-west8",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west9/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "europe-west9",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west9/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "europe-west9",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/europe-west9/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "europe-west9",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/global/gemini-2.5-flash-lite/global-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "global",
+      "deployment_type": "global-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Model-specific processing commitment; where context-size variants differ, only their shared guarantees are represented."
+        }
+      ]
+    },
+    {
+      "id": "gcp/global/gemini-2.5-flash/global-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "global",
+      "deployment_type": "global-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Model-specific processing commitment; where context-size variants differ, only their shared guarantees are represented."
+        }
+      ]
+    },
+    {
+      "id": "gcp/global/gemini-2.5-pro/global-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "global",
+      "deployment_type": "global-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Model-specific processing commitment; where context-size variants differ, only their shared guarantees are represented."
+        }
+      ]
+    },
+    {
+      "id": "gcp/global/gemini-3.8-flash/global-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-3.8-flash",
+      "model_version": null,
+      "source_region": "global",
+      "deployment_type": "global-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:54:00Z",
+          "description": "Public documentation lists this model and endpoint."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency",
+          "observed_at": "2026-10-14T10:54:00Z",
+          "description": "Model-specific residency table documents this processing boundary; global endpoints have no geographic restriction."
+        }
+      ]
+    },
+    {
+      "id": "gcp/northamerica-northeast1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "northamerica-northeast1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "CA"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Model-specific processing commitment; where context-size variants differ, only their shared guarantees are represented."
+        }
+      ]
+    },
+    {
+      "id": "gcp/northamerica-northeast1/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "northamerica-northeast1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "CA"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Model-specific processing commitment; where context-size variants differ, only their shared guarantees are represented."
+        }
+      ]
+    },
+    {
+      "id": "gcp/southamerica-east1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "southamerica-east1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-central1/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "us-central1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-central1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "us-central1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-central1/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "us-central1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-east1/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "us-east1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-east1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "us-east1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-east1/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "us-east1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-east4/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "us-east4",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-east4/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "us-east4",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-east4/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "us-east4",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-east5/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "us-east5",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-east5/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "us-east5",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-east5/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "us-east5",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-south1/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "us-south1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-south1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "us-south1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-south1/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "us-south1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-west1/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "us-west1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-west1/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "us-west1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-west1/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "us-west1",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-west4/gemini-2.5-flash-lite/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash-lite",
+      "model_version": null,
+      "source_region": "us-west4",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-west4/gemini-2.5-flash/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-flash",
+      "model_version": null,
+      "source_region": "us-west4",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us-west4/gemini-2.5-pro/regional-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-2.5-pro",
+      "model_version": null,
+      "source_region": "us-west4",
+      "deployment_type": "regional-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        }
+      ]
+    },
+    {
+      "id": "gcp/us/gemini-3.8-flash/multi-region-endpoint",
+      "provider": "gcp",
+      "model_id": "gemini-3.8-flash",
+      "model_version": null,
+      "source_region": "us",
+      "deployment_type": "multi-region-endpoint",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "observed_at": "2026-10-14T10:54:00Z",
+          "description": "Public documentation lists this model and endpoint."
+        },
+        {
+          "kind": "processing",
+          "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency",
+          "observed_at": "2026-10-14T10:54:00Z",
+          "description": "Model-specific residency table documents this processing boundary; global endpoints have no geographic restriction."
+        }
+      ]
+    }
+  ]
+}

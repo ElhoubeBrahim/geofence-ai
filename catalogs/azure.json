@@ -1,0 +1,5200 @@
+{
+  "schema_version": 1,
+  "placements": [
+    {
+      "id": "azure/australiaeast/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "australiaeast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/australiaeast/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "australiaeast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/australiaeast/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "australiaeast",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "AU"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/australiaeast/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "australiaeast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/brazilsouth/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "brazilsouth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/brazilsouth/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "brazilsouth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/brazilsouth/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "brazilsouth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/canadaeast/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "canadaeast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/canadaeast/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "canadaeast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/canadaeast/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "canadaeast",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "CA"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/canadaeast/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "canadaeast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/centralus/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "centralus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/centralus/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "centralus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/centralus/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "centralus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/centralus/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "centralus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/centralus/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "centralus",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/centralus/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "centralus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/centralus/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "centralus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "eastus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "eastus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus/gpt-4.1/2025-04-14/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "eastus",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "eastus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "eastus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "eastus",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "eastus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "eastus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus2/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "eastus2",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus2/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "eastus2",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus2/gpt-4.1/2025-04-14/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "eastus2",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus2/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "eastus2",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus2/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "eastus2",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus2/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "eastus2",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus2/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "eastus2",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/eastus2/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "eastus2",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/francecentral/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "francecentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/francecentral/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "francecentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/francecentral/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "francecentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/francecentral/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "francecentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/francecentral/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "francecentral",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "FR"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/francecentral/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "francecentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/francecentral/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "francecentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/germanywestcentral/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "germanywestcentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/germanywestcentral/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "germanywestcentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/germanywestcentral/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "germanywestcentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/germanywestcentral/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "germanywestcentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/germanywestcentral/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "germanywestcentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/germanywestcentral/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "germanywestcentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/italynorth/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "italynorth",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/italynorth/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "italynorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/italynorth/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "italynorth",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/italynorth/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "italynorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/italynorth/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "italynorth",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/italynorth/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "italynorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/japaneast/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "japaneast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/japaneast/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "japaneast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/japaneast/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "japaneast",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "JP"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/japaneast/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "japaneast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/koreacentral/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "koreacentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/koreacentral/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "koreacentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/koreacentral/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "koreacentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/northcentralus/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "northcentralus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/northcentralus/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "northcentralus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/northcentralus/gpt-4.1/2025-04-14/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "northcentralus",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/northcentralus/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "northcentralus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/northcentralus/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "northcentralus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/northcentralus/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "northcentralus",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/northcentralus/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "northcentralus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/northcentralus/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "northcentralus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/norwayeast/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "norwayeast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/norwayeast/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "norwayeast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/norwayeast/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "norwayeast",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "NO"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/norwayeast/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "norwayeast",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/polandcentral/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "polandcentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/polandcentral/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "polandcentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/polandcentral/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "polandcentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/polandcentral/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "polandcentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/polandcentral/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "polandcentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/polandcentral/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "polandcentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/southafricanorth/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "southafricanorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/southafricanorth/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "southafricanorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/southafricanorth/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "southafricanorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/southcentralus/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "southcentralus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/southcentralus/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "southcentralus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/southcentralus/gpt-4.1/2025-04-14/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "southcentralus",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/southcentralus/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "southcentralus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/southcentralus/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "southcentralus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/southcentralus/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "southcentralus",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/southcentralus/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "southcentralus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/southcentralus/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "southcentralus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/southeastasia/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "southeastasia",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/southeastasia/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "southeastasia",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/southindia/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "southindia",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/southindia/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "southindia",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/southindia/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "southindia",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "IN"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/southindia/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "southindia",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/spaincentral/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "spaincentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/spaincentral/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "spaincentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/spaincentral/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "spaincentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/spaincentral/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "spaincentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/spaincentral/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "spaincentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/spaincentral/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "spaincentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/swedencentral/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "swedencentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/swedencentral/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "swedencentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/swedencentral/gpt-4.1/2025-04-14/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "swedencentral",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "SE"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/swedencentral/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "swedencentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/swedencentral/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "swedencentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/swedencentral/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "swedencentral",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "SE"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/swedencentral/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "swedencentral",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/swedencentral/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "swedencentral",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/switzerlandnorth/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "switzerlandnorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/switzerlandnorth/gpt-4.1/2025-04-14/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "switzerlandnorth",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "CH"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/switzerlandnorth/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "switzerlandnorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/switzerlandnorth/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "switzerlandnorth",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "CH"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/switzerlandnorth/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "switzerlandnorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/uaenorth/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "uaenorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/uaenorth/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "uaenorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/uaenorth/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "uaenorth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/uksouth/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "uksouth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/uksouth/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "uksouth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/uksouth/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "uksouth",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "GB"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/uksouth/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "uksouth",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/westeurope/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "westeurope",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/westeurope/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "westeurope",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/westeurope/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "westeurope",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/westeurope/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "westeurope",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/westeurope/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "westeurope",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/westeurope/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "westeurope",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "westus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "westus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus/gpt-4.1/2025-04-14/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "westus",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "westus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "westus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "westus",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "westus",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "westus",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus3/gpt-4.1/2025-04-14/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "westus3",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus3/gpt-4.1/2025-04-14/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "westus3",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus3/gpt-4.1/2025-04-14/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4.1",
+      "model_version": "2025-04-14",
+      "source_region": "westus3",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus3/gpt-4o/2024-11-20/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "westus3",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus3/gpt-4o/2024-11-20/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "westus3",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus3/gpt-4o/2024-11-20/Standard",
+      "provider": "azure",
+      "model_id": "gpt-4o",
+      "model_version": "2024-11-20",
+      "source_region": "westus3",
+      "deployment_type": "Standard",
+      "availability": "listed",
+      "processing": {
+        "scope": "region",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Standard/Regional availability documentation states processing in the deployment region."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus3/gpt-5/2025-08-07/DataZoneStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "westus3",
+      "deployment_type": "DataZoneStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "geography",
+        "countries": [
+          "US"
+        ]
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "EU Data Zone follows the Azure EU Data Boundary, including EFTA, not strict EU-only; US Data Zone remains in the US."
+        }
+      ]
+    },
+    {
+      "id": "azure/westus3/gpt-5/2025-08-07/GlobalStandard",
+      "provider": "azure",
+      "model_id": "gpt-5",
+      "model_version": "2025-08-07",
+      "source_region": "westus3",
+      "deployment_type": "GlobalStandard",
+      "availability": "listed",
+      "processing": {
+        "scope": "global",
+        "countries": []
+      },
+      "storage": {
+        "scope": "unknown",
+        "countries": []
+      },
+      "evidence": [
+        {
+          "kind": "availability",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Public documentation lists this model, endpoint and deployment mode."
+        },
+        {
+          "kind": "processing",
+          "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "observed_at": "2026-10-14T10:42:25Z",
+          "description": "Global deployments can process requests in any geography where the model is deployed."
+        }
+      ]
+    }
+  ]
+}
