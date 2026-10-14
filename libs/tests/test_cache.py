@@ -50,7 +50,7 @@ def test_failed_refresh_keeps_previous_cache(tmp_path, monkeypatch, failure):
                 raise URLError("offline")
             if failure == "wrong-provider":
                 return (CATALOGS / "aws.json").read_text()
-            return '{}'
+            return "{}"
         return downloader(url)
 
     monkeypatch.setattr("geofence_ai.cache.download", broken)
@@ -77,7 +77,10 @@ def test_catalog_directory_flag_before_or_after_command(capsys):
 
 
 def test_provenance_roundtrip():
-    source = CatalogSource(repository="https://github.com/ElhoubeBrahim/geofence-ai",
-                           commit=COMMIT, downloaded_at="2026-10-14T12:00:00Z")
+    source = CatalogSource(
+        repository="https://github.com/ElhoubeBrahim/geofence-ai",
+        commit=COMMIT,
+        downloaded_at="2026-10-14T12:00:00Z",
+    )
     catalog = Catalog(Catalog.load_directory(CATALOGS).snapshot.placements, provenance=source)
     assert Catalog.from_json(catalog.to_json()).snapshot.provenance == source

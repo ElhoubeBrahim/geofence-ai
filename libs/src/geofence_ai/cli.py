@@ -17,8 +17,12 @@ def parser() -> argparse.ArgumentParser:
     root.add_argument("--catalog-dir", type=Path, default=default_catalog_dir())
     commands = root.add_subparsers(dest="command", required=True)
     init = commands.add_parser("init", help="Download the maintained repository catalog")
-    init.add_argument("--refresh", action="store_true", help="Replace an existing cache after validation")
-    init.add_argument("--ref", default=DEFAULT_REF, help="Repository branch, tag or commit (default: main)")
+    init.add_argument(
+        "--refresh", action="store_true", help="Replace an existing cache after validation"
+    )
+    init.add_argument(
+        "--ref", default=DEFAULT_REF, help="Repository branch, tag or commit (default: main)"
+    )
     search = commands.add_parser("search", help="Search locally cached model placements")
     search.add_argument("query", nargs="?", default="")
     search.add_argument("--cloud", action="append", choices=("azure", "aws", "gcp"))
@@ -94,8 +98,11 @@ def run(argv: list[str] | None = None) -> int:
             return {"ALLOWED": 0, "BLOCKED": 2, "UNKNOWN": 3}[value["status"]]
         if args.storage is not None or args.max_age_days is not None:
             raise ValueError("Geography options require --jurisdiction or --policy")
-        placements = tuple(item for item in catalog.search(args.query)
-                           if not args.cloud or item.provider in args.cloud)
+        placements = tuple(
+            item
+            for item in catalog.search(args.query)
+            if not args.cloud or item.provider in args.cloud
+        )
         if args.format == "text":
             for item in placements:
                 print(
@@ -104,17 +111,23 @@ def run(argv: list[str] | None = None) -> int:
                     f"processing={item.processing.scope} {','.join(item.processing.countries)}"
                 )
             print(f"{len(placements)} placements; curated catalog, not exhaustive")
-            print("Entry region does not guarantee processing residency; use --jurisdiction to check.")
+            print(
+                "Entry region does not guarantee processing residency; use --jurisdiction to check."
+            )
         else:
-            emit({
-                "geography_basis": "not_evaluated",
-                "catalog_provenance": (
-                    catalog.snapshot.provenance.model_dump(mode="json")
-                    if catalog.snapshot.provenance else None
-                ),
-                "notice": "source_region is the entry region, not a processing guarantee",
-                "placements": [item.model_dump(mode="json") for item in placements],
-            }, args.format)
+            emit(
+                {
+                    "geography_basis": "not_evaluated",
+                    "catalog_provenance": (
+                        catalog.snapshot.provenance.model_dump(mode="json")
+                        if catalog.snapshot.provenance
+                        else None
+                    ),
+                    "notice": "source_region is the entry region, not a processing guarantee",
+                    "placements": [item.model_dump(mode="json") for item in placements],
+                },
+                args.format,
+            )
         return 0
     value = report(catalog, read_policy(args))
     if args.format == "text":

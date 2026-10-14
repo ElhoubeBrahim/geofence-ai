@@ -30,14 +30,19 @@ def download(url: str) -> str:
 
 
 def initialize(
-    directory: Path, *, refresh: bool = False, ref: str = DEFAULT_REF,
+    directory: Path,
+    *,
+    refresh: bool = False,
+    ref: str = DEFAULT_REF,
 ) -> Catalog:
     target = directory / "catalog.json"
     if target.exists() and not refresh:
         return Catalog.load(target)
     if any((directory / f"{provider}.json").exists() for provider in ("azure", "aws", "gcp")):
         raise ValueError("Use a separate cache directory, not the canonical provider directory")
-    payload = json.loads(download(f"https://api.github.com/repos/{REPOSITORY}/commits/{quote(ref, safe='')}"))
+    payload = json.loads(
+        download(f"https://api.github.com/repos/{REPOSITORY}/commits/{quote(ref, safe='')}")
+    )
     commit = payload.get("sha") if isinstance(payload, dict) else None
     if not isinstance(commit, str) or not re.fullmatch(r"[0-9a-f]{40}", commit):
         raise ValueError("Repository response has no valid commit SHA")
@@ -45,12 +50,20 @@ def initialize(
     for provider in ("azure", "aws", "gcp"):
         url = f"https://raw.githubusercontent.com/{REPOSITORY}/{commit}/catalogs/{provider}.json"
         snapshot = Catalog.from_json(download(url)).snapshot
-        if not snapshot.placements or any(item.provider != provider for item in snapshot.placements):
-            raise ValueError(f"Downloaded {provider} catalog must be nonempty and provider-specific")
+        if not snapshot.placements or any(
+            item.provider != provider for item in snapshot.placements
+        ):
+            raise ValueError(
+                f"Downloaded {provider} catalog must be nonempty and provider-specific"
+            )
         placements.extend(snapshot.placements)
-    catalog = Catalog(tuple(placements), provenance=CatalogSource(
-        repository=f"https://github.com/{REPOSITORY}", commit=commit,
-        downloaded_at=datetime.now(UTC),
-    ))
+    catalog = Catalog(
+        tuple(placements),
+        provenance=CatalogSource(
+            repository=f"https://github.com/{REPOSITORY}",
+            commit=commit,
+            downloaded_at=datetime.now(UTC),
+        ),
+    )
     catalog.save(target)
     return catalog

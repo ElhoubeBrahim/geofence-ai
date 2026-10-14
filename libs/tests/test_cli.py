@@ -45,8 +45,22 @@ def test_cli_policy_and_formats(tmp_path, capsys, monkeypatch, output):
 
 
 def test_unknown_model_is_not_unavailable(capsys):
-    assert run(["check", "--cloud", "aws", "--model", "not-in-catalog",
-                "--jurisdiction", "EU", "--format", "json"]) == 3
+    assert (
+        run(
+            [
+                "check",
+                "--cloud",
+                "aws",
+                "--model",
+                "not-in-catalog",
+                "--jurisdiction",
+                "EU",
+                "--format",
+                "json",
+            ]
+        )
+        == 3
+    )
     value = json.loads(capsys.readouterr().out)
     assert value["missing_models"] == ["not-in-catalog"]
     assert not value["results"]
@@ -54,11 +68,21 @@ def test_unknown_model_is_not_unavailable(capsys):
 
 def test_storage_is_not_inferred_and_stale_catalog_is_unknown():
     catalog = Catalog.load_directory(CATALOGS)
-    policy = Policy(models=("gemini-2.5-flash",), providers=("gcp",),
-                    processing=jurisdiction("EU"), storage=jurisdiction("EU"))
+    policy = Policy(
+        models=("gemini-2.5-flash",),
+        providers=("gcp",),
+        processing=jurisdiction("EU"),
+        storage=jurisdiction("EU"),
+    )
     assert report(catalog, policy, now=NOW)["status"] == "UNKNOWN"
-    assert report(catalog, policy.model_copy(update={"storage": None}),
-                  now=datetime(2026, 11, 14, tzinfo=UTC))["status"] == "UNKNOWN"
+    assert (
+        report(
+            catalog,
+            policy.model_copy(update={"storage": None}),
+            now=datetime(2026, 11, 14, tzinfo=UTC),
+        )["status"]
+        == "UNKNOWN"
+    )
 
 
 def test_azure_only_lists_supported_modes():
@@ -68,8 +92,9 @@ def test_azure_only_lists_supported_modes():
 
 
 def test_all_requested_models_need_a_candidate():
-    policy = Policy(models=("gemini-2.5-flash", "absent"), providers=("gcp",),
-                    processing=jurisdiction("EU"))
+    policy = Policy(
+        models=("gemini-2.5-flash", "absent"), providers=("gcp",), processing=jurisdiction("EU")
+    )
     assert report(Catalog.load_directory(CATALOGS), policy, now=NOW)["status"] == "UNKNOWN"
 
 
@@ -83,7 +108,7 @@ def test_invalid_input_has_no_report_on_stdout(monkeypatch, capsys):
 
 def test_policy_cannot_be_combined_with_flags(tmp_path):
     path = tmp_path / "policy.json"
-    path.write_text('{}')
+    path.write_text("{}")
     with pytest.raises(ValueError, match="not both"):
         run(["check", "--policy", str(path), "--model", "gpt-5"])
 
@@ -94,8 +119,11 @@ def test_processing_discovery_not_entry_region():
     allowed = [item.placement for item in evaluations if item.decision.status == "ALLOWED"]
     assert allowed
     assert all(item.processing.countries == ("SG",) for item in allowed)
-    singapore_entries = [item for item in evaluations
-                         if item.placement.source_region in ("southeastasia", "ap-southeast-1")]
+    singapore_entries = [
+        item
+        for item in evaluations
+        if item.placement.source_region in ("southeastasia", "ap-southeast-1")
+    ]
     assert singapore_entries
     assert all(item.decision.status != "ALLOWED" for item in singapore_entries)
 
@@ -133,8 +161,11 @@ def test_discovery_policy_without_models(tmp_path, capsys, monkeypatch):
     path.write_text("providers: [gcp]\nprocessing: SG\n")
     assert run(["search", "--policy", str(path), "--format", "json"]) == 0
     data = json.loads(capsys.readouterr().out)
-    assert all(group["provider"] == "gcp" for section in ("matches", "unknown", "excluded")
-               for group in data[section])
+    assert all(
+        group["provider"] == "gcp"
+        for section in ("matches", "unknown", "excluded")
+        for group in data[section]
+    )
 
 
 def test_discovery_unknown_stale_and_query_filters():
@@ -147,8 +178,11 @@ def test_discovery_unknown_stale_and_query_filters():
     assert stale["status"] == "UNKNOWN"
     assert not stale["matches"]
     gemini = discovery_report(catalog, policy, "GEMINI", now=NOW)
-    assert all(group["provider"] == "gcp" for section in ("matches", "unknown", "excluded")
-               for group in gemini[section])
+    assert all(
+        group["provider"] == "gcp"
+        for section in ("matches", "unknown", "excluded")
+        for group in gemini[section]
+    )
 
 
 def test_search_rejects_unapplied_geography_options():

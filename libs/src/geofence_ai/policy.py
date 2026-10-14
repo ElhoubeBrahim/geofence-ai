@@ -9,7 +9,9 @@ def jurisdiction(value: str) -> Boundary:
     if name == "GLOBAL":
         return Boundary(scope="global")
     if name in ("EU", "EEA"):
-        return Boundary(scope="geography", countries=EU_COUNTRIES if name == "EU" else EEA_COUNTRIES)
+        return Boundary(
+            scope="geography", countries=EU_COUNTRIES if name == "EU" else EEA_COUNTRIES
+        )
     if name == "UK":
         name = "GB"
     return Boundary(scope="region", countries=(name,))
@@ -33,7 +35,10 @@ def evaluate(placement: Placement, policy: Policy, *, now: datetime | None = Non
     if placement.retirement_at is not None and placement.retirement_at <= checked_at:
         blocked.append("Model or deployment has retired")
 
-    requirements = [("availability", None, None), ("processing", placement.processing, policy.processing)]
+    requirements = [
+        ("availability", None, None),
+        ("processing", placement.processing, policy.processing),
+    ]
     if policy.storage is not None:
         requirements.append(("storage", placement.storage, policy.storage))
     for kind, actual, required in requirements:

@@ -16,13 +16,14 @@ NOW = datetime.fromisoformat(CORPUS["now"])
 def test_policy_corpus(case):
     raw = {**CORPUS["placement"], **case["placement"]}
     if "observed_at" in case:
-        raw["evidence"] = [
-            {**item, "observed_at": case["observed_at"]} for item in raw["evidence"]
-        ]
+        raw["evidence"] = [{**item, "observed_at": case["observed_at"]} for item in raw["evidence"]]
     placement = Placement.model_validate(raw)
-    policy = Policy.model_validate({
-        "processing": jurisdiction(case["jurisdiction"]), **case.get("policy", {}),
-    })
+    policy = Policy.model_validate(
+        {
+            "processing": jurisdiction(case["jurisdiction"]),
+            **case.get("policy", {}),
+        }
+    )
     decision = evaluate(placement, policy, now=NOW)
     assert decision.status == case["expected"]
     assert decision.reasons
@@ -48,10 +49,15 @@ def test_catalog_roundtrip_and_duplicates():
 
 def test_diff_ignores_refresh_timestamp_but_tracks_boundaries():
     placement = Placement.model_validate(CORPUS["placement"])
-    refreshed = Placement.model_validate({
-        **CORPUS["placement"],
-        "evidence": [{**item, "observed_at": "2026-10-14T10:00:00Z"} for item in CORPUS["placement"]["evidence"]],
-    })
+    refreshed = Placement.model_validate(
+        {
+            **CORPUS["placement"],
+            "evidence": [
+                {**item, "observed_at": "2026-10-14T10:00:00Z"}
+                for item in CORPUS["placement"]["evidence"]
+            ],
+        }
+    )
     assert Catalog((refreshed,)).diff(Catalog((placement,)))["changed"] == []
     changed = placement.model_copy(update={"processing": Boundary(scope="global")})
     assert Catalog((changed,)).diff(Catalog((placement,)))["changed"] == [placement.id]

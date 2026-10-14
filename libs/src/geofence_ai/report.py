@@ -26,14 +26,14 @@ def report(catalog: Catalog, policy: Policy, *, now: datetime | None = None) -> 
     for result in results:
         counts[result["decision"]["status"]] += 1
     missing = [
-        model for model in policy.models
+        model
+        for model in policy.models
         if not any(item["placement"]["model_id"] == model for item in results)
     ]
     model_statuses = {}
     for model in policy.models:
         decisions = [
-            item["decision"]["status"] for item in results
-            if item["placement"]["model_id"] == model
+            item["decision"]["status"] for item in results if item["placement"]["model_id"] == model
         ]
         if "ALLOWED" in decisions:
             model_statuses[model] = "ALLOWED"
@@ -52,7 +52,8 @@ def report(catalog: Catalog, policy: Policy, *, now: datetime | None = None) -> 
         "geography_basis": "processing",
         "catalog_provenance": (
             catalog.snapshot.provenance.model_dump(mode="json")
-            if catalog.snapshot.provenance else None
+            if catalog.snapshot.provenance
+            else None
         ),
         "evaluated_at": now.isoformat(),
         "policy": policy.model_dump(mode="json"),
@@ -102,7 +103,11 @@ def text_report(value: dict[str, Any]) -> str:
 
 
 def discovery_report(
-    catalog: Catalog, policy: Policy, query: str = "", *, now: datetime | None = None,
+    catalog: Catalog,
+    policy: Policy,
+    query: str = "",
+    *,
+    now: datetime | None = None,
 ) -> dict[str, Any]:
     if not policy.providers:
         raise ValueError("Discovery policies require at least one provider")
@@ -117,9 +122,14 @@ def discovery_report(
         placement, decision = evaluation.placement, evaluation.decision
         counts[decision.status] += 1
         key = (placement.provider, placement.model_id)
-        group = groups[decision.status].setdefault(key, {
-            "provider": placement.provider, "model_id": placement.model_id, "placements": [],
-        })
+        group = groups[decision.status].setdefault(
+            key,
+            {
+                "provider": placement.provider,
+                "model_id": placement.model_id,
+                "placements": [],
+            },
+        )
         group["placements"].append(evaluation.model_dump(mode="json"))
     status = "ALLOWED" if counts["ALLOWED"] else "UNKNOWN" if counts["UNKNOWN"] else "BLOCKED"
     if not sum(counts.values()):
@@ -129,7 +139,8 @@ def discovery_report(
         "geography_basis": "processing",
         "catalog_provenance": (
             catalog.snapshot.provenance.model_dump(mode="json")
-            if catalog.snapshot.provenance else None
+            if catalog.snapshot.provenance
+            else None
         ),
         "evaluated_at": now.isoformat(),
         "query": query,
@@ -175,8 +186,9 @@ def text_discovery_report(value: dict[str, Any]) -> str:
                 )
     lines.append(f"\nUnresolved (not confirmed matches): {value['summary']['UNKNOWN']} placements")
     for group in value["unknown"]:
-        reasons = sorted({reason for item in group["placements"]
-                          for reason in item["decision"]["reasons"]})
+        reasons = sorted(
+            {reason for item in group["placements"] for reason in item["decision"]["reasons"]}
+        )
         lines.append(
             f"  {group['provider']} {group['model_id']}: {len(group['placements'])} placements; "
             + "; ".join(reasons)

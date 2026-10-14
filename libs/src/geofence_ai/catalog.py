@@ -9,7 +9,10 @@ from .policy import evaluate
 
 class Catalog:
     def __init__(
-        self, placements: tuple[Placement, ...] = (), *, provenance: CatalogSource | None = None,
+        self,
+        placements: tuple[Placement, ...] = (),
+        *,
+        provenance: CatalogSource | None = None,
     ) -> None:
         self.snapshot = Snapshot(placements=placements, provenance=provenance)
 
@@ -50,7 +53,10 @@ class Catalog:
         target = Path(path)
         target.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.NamedTemporaryFile(
-            mode="w", encoding="utf-8", dir=target.parent, delete=False,
+            mode="w",
+            encoding="utf-8",
+            dir=target.parent,
+            delete=False,
         ) as handle:
             temporary = Path(handle.name)
             try:
@@ -65,8 +71,10 @@ class Catalog:
 
     def search(self, query: str = "", *, provider: str | None = None) -> tuple[Placement, ...]:
         return tuple(
-            item for item in self.snapshot.placements
-            if query.lower() in item.model_id.lower() and (provider is None or item.provider == provider)
+            item
+            for item in self.snapshot.placements
+            if query.lower() in item.model_id.lower()
+            and (provider is None or item.provider == provider)
         )
 
     def get(self, placement_id: str) -> Placement:
@@ -76,7 +84,11 @@ class Catalog:
         raise KeyError(placement_id)
 
     def discover(
-        self, policy: Policy, query: str = "", *, now: datetime | None = None,
+        self,
+        policy: Policy,
+        query: str = "",
+        *,
+        now: datetime | None = None,
     ) -> tuple[Evaluation, ...]:
         return tuple(
             Evaluation(placement=item, decision=evaluate(item, policy, now=now))
@@ -86,7 +98,11 @@ class Catalog:
         )
 
     def check(
-        self, model_id: str, policy: Policy, *, now: datetime | None = None,
+        self,
+        model_id: str,
+        policy: Policy,
+        *,
+        now: datetime | None = None,
     ) -> tuple[Decision, ...]:
         return tuple(
             evaluate(item, policy, now=now)
@@ -107,8 +123,10 @@ class Catalog:
             "added": sorted(new.keys() - old.keys()),
             "removed": sorted(old.keys() - new.keys()),
             "changed": sorted(
-                key for key in new.keys() & old.keys()
-                if new[key].model_dump(exclude={"evidence"}) != old[key].model_dump(exclude={"evidence"})
+                key
+                for key in new.keys() & old.keys()
+                if new[key].model_dump(exclude={"evidence"})
+                != old[key].model_dump(exclude={"evidence"})
                 or tuple((e.kind, e.source, e.description) for e in new[key].evidence)
                 != tuple((e.kind, e.source, e.description) for e in old[key].evidence)
             ),
