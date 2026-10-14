@@ -28,7 +28,7 @@ libs/pyproject.toml               Python packaging and executable entry points
 libs/src/geofence_ai/             Importable library and CLI
 libs/tests/                       Python regression tests
 scripts/                          Catalog builder (build_catalogs.py)
-tests/fixtures/                   Policy regression corpus
+tests/fixtures/                   Rule cases and hand-verified decisions
 examples/                         User-facing JSON/YAML policies
 docs/                             Command reference and cloud coverage
 ```
@@ -45,6 +45,13 @@ Importing the library must not run commands or make network requests.
 
 `init` fetches the root `catalogs/` files from a repository commit. Publish reviewed catalog changes
 by committing and pushing them to the chosen repository revision before downloading that revision.
+
+## Fixing a wrong decision
+
+When a result disagrees with the provider's documentation, fix the catalog builder or the
+evaluator, then add the case to `tests/fixtures/verified-cases.json`. See
+[the fixtures guide](tests/fixtures/README.md). The case then runs on every test run and every
+catalog refresh.
 
 ## Refreshing catalogs
 
