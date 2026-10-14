@@ -16,5 +16,5 @@ Search these files from the repository root:
 geofence --catalog-dir ./catalogs search --jurisdiction EU
 ```
 
-See [catalog coverage](../docs/providers.md), [CLI commands](../docs/usage.md) and
+See [provider catalog notes](../docs/providers.md), [CLI commands](../docs/usage.md) and
 [contribution guidelines](../CONTRIBUTING.md).
