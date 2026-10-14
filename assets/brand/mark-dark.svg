@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Geofence AI</title>
+  <rect x="2" y="2" width="12.5" height="12.5" rx="2.2" fill="#25272D"/>
+  <rect x="18.5" y="2" width="12.5" height="12.5" rx="2.2" fill="#F28A3B"/>
+  <rect x="35" y="2" width="12.5" height="12.5" rx="2.2" fill="#F28A3B"/>
+  <rect x="51.5" y="2" width="12.5" height="12.5" rx="2.2" fill="#25272D"/>
+  <rect x="2" y="18.5" width="12.5" height="12.5" rx="2.2" fill="#F28A3B"/>
+  <rect x="18.5" y="18.5" width="12.5" height="12.5" rx="2.2" fill="#F28A3B"/>
+  <rect x="35" y="18.5" width="12.5" height="12.5" rx="2.2" fill="#F28A3B"/>
+  <rect x="51.5" y="18.5" width="12.5" height="12.5" rx="2.2" fill="#25272D"/>
+  <rect x="2" y="35" width="12.5" height="12.5" rx="2.2" fill="#25272D"/>
+  <rect x="18.5" y="35" width="12.5" height="12.5" rx="2.2" fill="#F28A3B"/>
+  <rect x="35" y="35" width="12.5" height="12.5" rx="2.2" fill="#F28A3B"/>
+  <rect x="51.5" y="35" width="12.5" height="12.5" rx="2.2" fill="#F28A3B"/>
+  <rect x="2" y="51.5" width="12.5" height="12.5" rx="2.2" fill="#25272D"/>
+  <rect x="18.5" y="51.5" width="12.5" height="12.5" rx="2.2" fill="#25272D"/>
+  <rect x="35" y="51.5" width="12.5" height="12.5" rx="2.2" fill="#F28A3B"/>
+  <rect x="51.5" y="51.5" width="12.5" height="12.5" rx="2.2" fill="#25272D"/>
+</svg>

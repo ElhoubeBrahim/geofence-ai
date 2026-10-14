@@ -7,7 +7,7 @@ import yaml
 
 from geofence_ai import Catalog, Policy, discovery_report, jurisdiction, report
 from geofence_ai.report import text_report
-from geofence_ai.cli import main, run
+from geofence_ai.cli import colorize, main, run
 from geofence_ai.constants import EU_COUNTRIES
 
 NOW = datetime(2026, 10, 14, 12, tzinfo=UTC)
@@ -257,3 +257,18 @@ def test_discovery_unknown_stale_and_query_filters():
 def test_search_rejects_unapplied_geography_options():
     with pytest.raises(ValueError, match="require --jurisdiction"):
         run(["search", "--storage", "SG"])
+
+
+def test_colorize_only_on_terminals_without_no_color(monkeypatch):
+    text = "ALLOWED aws\nBLOCKED gcp\nUNKNOWN azure\nUNKNOWNS stay plain"
+    monkeypatch.delenv("NO_COLOR", raising=False)
+    monkeypatch.setattr("sys.stdout.isatty", lambda: False)
+    assert colorize(text) == text
+    monkeypatch.setattr("sys.stdout.isatty", lambda: True)
+    colored = colorize(text)
+    assert "\033[32mALLOWED\033[0m" in colored
+    assert "\033[31mBLOCKED\033[0m" in colored
+    assert "\033[90mUNKNOWN\033[0m azure" in colored
+    assert "UNKNOWNS stay plain" in colored
+    monkeypatch.setenv("NO_COLOR", "1")
+    assert colorize(text) == text

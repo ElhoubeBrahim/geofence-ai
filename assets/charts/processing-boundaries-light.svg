@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="640" height="262" role="img" aria-label="Share of cataloged placements by documented processing boundary, per cloud">
+<text x="22" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="17" fill="#1B1D22">Where each cloud's models process your data</text>
+<text x="22" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#60646B">Share of cataloged placements by documented processing boundary</text>
+<text x="22" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="13" fill="#1B1D22">Azure</text><text x="22" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#60646B">5,274</text>
+<rect x="132.0" y="80" width="32.8" height="32" fill="#E8711A"/>
+<text x="139.0" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1B1D22">7%</text>
+<rect x="166.3" y="80" width="96.5" height="32" fill="#F5BE93"/>
+<text x="173.3" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1B1D22">20%</text>
+<rect x="264.3" y="80" width="346.4" height="32" fill="#2E3138"/>
+<text x="271.3" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#FFFFFF">72%</text>
+<rect x="612.2" y="80" width="4.3" height="32" fill="#D8D9D5"/>
+<text x="22" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="13" fill="#1B1D22">AWS</text><text x="22" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#60646B">2,525</text>
+<rect x="132.0" y="130" width="192.7" height="32" fill="#E8711A"/>
+<text x="139.0" y="151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1B1D22">40%</text>
+<rect x="326.2" y="130" width="99.4" height="32" fill="#F5BE93"/>
+<text x="333.2" y="151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1B1D22">21%</text>
+<rect x="427.1" y="130" width="181.0" height="32" fill="#2E3138"/>
+<text x="434.1" y="151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#FFFFFF">38%</text>
+<rect x="609.5" y="130" width="7.0" height="32" fill="#D8D9D5"/>
+<text x="22" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="13" fill="#1B1D22">Google Cloud</text><text x="22" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#60646B">454</text>
+<rect x="132.0" y="180" width="51.0" height="32" fill="#E8711A"/>
+<text x="139.0" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1B1D22">11%</text>
+<rect x="184.5" y="180" width="37.0" height="32" fill="#F5BE93"/>
+<text x="191.5" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1B1D22">8%</text>
+<rect x="223.0" y="180" width="68.1" height="32" fill="#2E3138"/>
+<text x="230.0" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#FFFFFF">14%</text>
+<rect x="292.6" y="180" width="323.9" height="32" fill="#D8D9D5"/>
+<text x="299.6" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1B1D22">67%</text>
+<rect x="132" y="228" width="11" height="11" fill="#E8711A"/><text x="148" y="237.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1B1D22">One country</text>
+<rect x="239" y="228" width="11" height="11" fill="#F5BE93"/><text x="255" y="237.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1B1D22">Country group</text>
+<rect x="359" y="228" width="11" height="11" fill="#2E3138"/><text x="375" y="237.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1B1D22">Global</text>
+<rect x="433" y="228" width="11" height="11" fill="#D8D9D5"/><text x="449" y="237.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1B1D22">Undocumented</text>
+<text x="132" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#60646B">Source: geofence catalogs, evidence observed 2026-10-14</text></svg>

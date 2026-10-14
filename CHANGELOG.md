@@ -15,7 +15,6 @@
 - Distinguish request entry regions from processing boundaries, with confirmed matches
   separated from unresolved and excluded placements.
 - Evaluate catalogs programmatically through the Python library. Requires Python 3.11+.
-  placements per cloud model.
 
 ### Limitations
 

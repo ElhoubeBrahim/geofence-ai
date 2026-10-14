@@ -293,6 +293,9 @@ These decisions apply to documented placement options, not verified running depl
 All searches and checks support `--format text`, `--format json` and `--format yaml`.
 JSON and YAML contain the same information. Reports go to stdout; errors go to stderr.
 
+In a terminal, text reports show `ALLOWED` in green, `BLOCKED` in red and `UNKNOWN` in gray.
+Colors are omitted when output is redirected or the `NO_COLOR` environment variable is set.
+
 Discovery reports contain `matches`, `unknown` and `excluded` groups. Check reports contain
 individual `results`, `model_statuses` and `missing_models`. Both include the evaluated policy,
 evaluation time, placement counts and catalog snapshot note.

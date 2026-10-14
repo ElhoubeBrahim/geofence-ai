@@ -1,5 +1,7 @@
 import argparse
 import json
+import os
+import re
 import sys
 from pathlib import Path
 
@@ -138,6 +140,18 @@ def text_model_listing(value: dict) -> str:
     return "\n".join(lines)
 
 
+# Standard terminal colors for the three decisions: green, red and gray.
+STATE_COLORS = {"ALLOWED": "32", "BLOCKED": "31", "UNKNOWN": "90"}
+STATE_WORDS = re.compile(r"\b(ALLOWED|BLOCKED|UNKNOWN)\b")
+
+
+def colorize(text: str) -> str:
+    """Color decision words when writing to a terminal, unless NO_COLOR is set."""
+    if os.environ.get("NO_COLOR") or not sys.stdout.isatty():
+        return text
+    return STATE_WORDS.sub(lambda m: f"\033[{STATE_COLORS[m.group(1)]}m{m.group(1)}\033[0m", text)
+
+
 def emit(value: object, output_format: str) -> None:
     if output_format == "json":
         print(json.dumps(value, indent=2))
@@ -167,7 +181,7 @@ def run(argv: list[str] | None = None) -> int:
         if args.policy or args.jurisdiction:
             value = discovery_report(catalog, read_policy(args), args.query)
             if args.format == "text":
-                print(text_discovery_report(value))
+                print(colorize(text_discovery_report(value)))
             else:
                 emit(value, args.format)
             return {"ALLOWED": 0, "BLOCKED": 2, "UNKNOWN": 3}[value["status"]]
@@ -208,7 +222,7 @@ def run(argv: list[str] | None = None) -> int:
         return 0
     value = report(catalog, read_policy(args))
     if args.format == "text":
-        print(text_report(value))
+        print(colorize(text_report(value)))
     else:
         emit(value, args.format)
     return {"ALLOWED": 0, "BLOCKED": 2, "UNKNOWN": 3}[value["status"]]
