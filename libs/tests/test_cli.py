@@ -32,7 +32,9 @@ def test_catalog_covers_provider_matrices_and_source_blockers():
         provider: len({item.model_id for item in catalog.search(provider=provider)})
         for provider in ("azure", "aws", "gcp")
     }
-    assert model_counts == {"azure": 105, "aws": 141, "gcp": 97}
+    # Floors rather than exact counts so the daily catalog refresh can add models; a parser
+    # that silently stops matching a documentation table drops far below these.
+    assert all(count >= 90 for count in model_counts.values()), model_counts
 
     azure_apac = [
         item
@@ -47,8 +49,13 @@ def test_catalog_covers_provider_matrices_and_source_blockers():
     aws_unmapped = [
         item for item in catalog.search(provider="aws") if item.deployment_type == "GEO"
     ]
-    assert len(aws_unmapped) == 39
+    assert aws_unmapped
     assert all(item.processing.scope == "unknown" for item in aws_unmapped)
+
+    # Cells showing only "EOL: <date>" are available models with a scheduled retirement.
+    sonnet = catalog.search("anthropic.claude-sonnet-4-5", provider="aws")
+    assert sonnet
+    assert all(item.retirement_at is not None for item in sonnet)
 
     gcp = catalog.search("gemini-3.8-flash", provider="gcp")
     assert any(

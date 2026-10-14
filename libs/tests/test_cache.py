@@ -32,12 +32,12 @@ def test_init_pins_commit_and_preserves_evidence(tmp_path, monkeypatch):
 
     monkeypatch.setattr("geofence_ai.cache.download", fetch)
     catalog = initialize(tmp_path)
-    assert len(calls) == 4
+    assert len(calls) == 5
     assert catalog.snapshot.provenance.commit == COMMIT
     assert catalog.snapshot.placements == Catalog.load_directory(CATALOGS).snapshot.placements
     assert Catalog.load_directory(tmp_path).snapshot == catalog.snapshot
     initialize(tmp_path)
-    assert len(calls) == 4
+    assert len(calls) == 5
 
 
 @pytest.mark.parametrize("failure", ["network", "invalid", "wrong-provider", "bad-commit"])

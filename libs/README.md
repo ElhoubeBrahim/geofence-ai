@@ -31,7 +31,9 @@ print(result["status"])
 every model. `discovery_report(catalog, policy)` groups confirmed, unknown and excluded placements
 by cloud/model. Search policies do not require model IDs; check policies do.
 `Catalog.from_json()` accepts the shared snapshot format for programmatic use.
-`Catalog.load_directory()` reads either a combined cached `catalog.json` or three provider files.
+`Catalog.load_directory()` reads either a combined cached `catalog.json` or three provider files,
+plus `models.json` when present. `Catalog.resolve(name)` maps a shared model name (or exact ID) to
+each cloud's model IDs; policies may use shared names in `Policy.models`.
 Downloaded snapshots include repository commit provenance, without changing evidence dates.
 
 See [policy documentation](../docs/usage.md) and [coverage](../docs/providers.md).

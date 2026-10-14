@@ -39,7 +39,13 @@ def parser() -> argparse.ArgumentParser:
     check.add_argument("--storage", help="Optional storage boundary")
     check.add_argument("--max-age-days", type=int)
     check.add_argument("--format", choices=("text", "json", "yaml"), default="text")
-    for command in (init, search, check):
+    models = commands.add_parser(
+        "models", help="Show the model IDs each cloud uses for a model (shared model names)"
+    )
+    models.add_argument("query", nargs="?", default="", help="Shared name or model ID text")
+    models.add_argument("--cloud", action="append", choices=("azure", "aws", "gcp"))
+    models.add_argument("--format", choices=("text", "json", "yaml"), default="text")
+    for command in (init, search, check, models):
         command.add_argument("--catalog-dir", type=Path, default=argparse.SUPPRESS)
     return root
 
@@ -70,6 +76,68 @@ def read_policy(args: argparse.Namespace) -> Policy:
     )
 
 
+def model_listing(catalog: Catalog, query: str, clouds: list[str] | None) -> dict:
+    """Shared names matching the query, plus matching model IDs that have no shared name."""
+    providers = tuple(clouds or ("azure", "aws", "gcp"))
+    counts: dict[tuple[str, str], int] = {}
+    for item in catalog.snapshot.placements:
+        if item.provider in providers:
+            counts[item.provider, item.model_id] = counts.get((item.provider, item.model_id), 0) + 1
+    needle = query.lower()
+    shared = []
+    for name, family in sorted(catalog.models.models.items()):
+        ids = {p: i for p, i in catalog.resolve(name).items() if p in providers}
+        texts = [name, *(model_id.lower() for values in ids.values() for model_id in values)]
+        if ids and any(needle in text for text in texts):
+            shared.append(
+                {
+                    "model": name,
+                    "publisher": family.publisher,
+                    "clouds": {
+                        provider: [
+                            {"id": model_id, "placements": counts[provider, model_id]}
+                            for model_id in ids[provider]
+                        ]
+                        for provider in providers
+                        if provider in ids
+                    },
+                    "not_offered": [provider for provider in providers if provider not in ids],
+                }
+            )
+    named = {
+        (provider, model_id)
+        for family in catalog.models.models.values()
+        for provider, ids in family.ids.items()
+        for model_id in ids
+    }
+    other = [
+        {"cloud": provider, "id": model_id, "placements": count}
+        for (provider, model_id), count in sorted(counts.items())
+        if needle in model_id.lower() and (provider, model_id) not in named
+    ]
+    return {"query": query, "shared": shared, "cloud_specific": other}
+
+
+def text_model_listing(value: dict) -> str:
+    lines = []
+    for entry in value["shared"]:
+        lines.append(f"{entry['model']} ({entry['publisher']})")
+        for provider, ids in entry["clouds"].items():
+            for item in ids:
+                lines.append(f"  {provider:<6} {item['id']}  ({item['placements']} placements)")
+        for provider in entry["not_offered"]:
+            lines.append(f"  {provider:<6} not offered")
+    if value["cloud_specific"]:
+        if lines:
+            lines.append("")
+        lines.append("Without a shared name (use the exact ID with --model):")
+        for item in value["cloud_specific"]:
+            lines.append(f"  {item['cloud']:<6} {item['id']}  ({item['placements']} placements)")
+    if not lines:
+        lines.append(f"No models match {value['query']!r}.")
+    return "\n".join(lines)
+
+
 def emit(value: object, output_format: str) -> None:
     if output_format == "json":
         print(json.dumps(value, indent=2))
@@ -88,6 +156,13 @@ def run(argv: list[str] | None = None) -> int:
         print("Evidence dates are unchanged. Use init --refresh to request an update.")
         return 0
     catalog = Catalog.load_directory(args.catalog_dir)
+    if args.command == "models":
+        value = model_listing(catalog, args.query, args.cloud)
+        if args.format == "text":
+            print(text_model_listing(value))
+        else:
+            emit(value, args.format)
+        return 0 if value["shared"] or value["cloud_specific"] else 1
     if args.command == "search":
         if args.policy or args.jurisdiction:
             value = discovery_report(catalog, read_policy(args), args.query)
@@ -105,9 +180,11 @@ def run(argv: list[str] | None = None) -> int:
         )
         if args.format == "text":
             for item in placements:
+                shared = catalog.family(item)
                 print(
                     f"{item.provider} {item.model_id} {item.model_version or ''} "
-                    f"entry={item.source_region} {item.deployment_type} "
+                    + (f"[{shared}] " if shared and shared != item.model_id else "")
+                    + f"entry={item.source_region} {item.deployment_type} "
                     f"processing={item.processing.scope} {','.join(item.processing.countries)}"
                 )
             print(f"{len(placements)} placements")

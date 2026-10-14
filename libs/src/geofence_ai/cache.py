@@ -3,11 +3,12 @@ import os
 import re
 from datetime import UTC, datetime
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
-from .catalog import Catalog
-from .models import CatalogSource
+from .catalog import MODELS_FILE, Catalog
+from .models import CatalogSource, ModelIndex
 
 REPOSITORY = "ElhoubeBrahim/geofence-ai"
 DEFAULT_REF = "main"
@@ -37,7 +38,7 @@ def initialize(
 ) -> Catalog:
     target = directory / "catalog.json"
     if target.exists() and not refresh:
-        return Catalog.load(target)
+        return Catalog.load_directory(directory)
     if any((directory / f"{provider}.json").exists() for provider in ("azure", "aws", "gcp")):
         raise ValueError("Use a separate cache directory, not the canonical provider directory")
     payload = json.loads(
@@ -57,6 +58,16 @@ def initialize(
                 f"Downloaded {provider} catalog must be nonempty and provider-specific"
             )
         placements.extend(snapshot.placements)
+    models = None
+    try:
+        models = ModelIndex.model_validate_json(
+            download(
+                f"https://raw.githubusercontent.com/{REPOSITORY}/{commit}/catalogs/{MODELS_FILE}"
+            )
+        )
+    except HTTPError as error:
+        if error.code != 404:  # revisions from before shared model names have no models.json
+            raise
     catalog = Catalog(
         tuple(placements),
         provenance=CatalogSource(
@@ -64,6 +75,12 @@ def initialize(
             commit=commit,
             downloaded_at=datetime.now(UTC),
         ),
+        models=models,
     )
+    models_target = directory / MODELS_FILE
+    if models is None:
+        models_target.unlink(missing_ok=True)
+    else:
+        Catalog.write_atomic(models_target, models.model_dump_json(indent=2))
     catalog.save(target)
     return catalog

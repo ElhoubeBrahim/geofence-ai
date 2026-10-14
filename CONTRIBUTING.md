@@ -69,6 +69,11 @@ especially rows marked **(wider)**, against the linked sources before merging. I
 manually, with an option to refresh evidence dates. For the workflow to open pull requests, enable
 "Allow GitHub Actions to create and approve pull requests" in the repository's Actions settings.
 
+`catalogs/models.json` maps one shared model name to the ID each cloud uses. It is edited by hand:
+the refresh report suggests possible cross-cloud matches and flags mappings whose models left the
+catalog, but only add a mapping after confirming the IDs are the same model (not a different
+snapshot, quantized build or variant).
+
 Catalog changes need official source links, honest observation dates and explicit boundaries.
 Do not infer processing/storage residency from region names alone.
 Update [coverage](docs/providers.md) when adding models/modes, and add regression cases.

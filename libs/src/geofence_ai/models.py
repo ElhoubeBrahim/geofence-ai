@@ -123,3 +123,41 @@ class Snapshot(Model):
         if len(ids) != len(set(ids)):
             raise ValueError("Placement IDs must be unique")
         return values
+
+
+class ModelFamily(Model):
+    """One model as published by its maker, with the model IDs each cloud uses for it."""
+
+    publisher: str = Field(min_length=1)
+    ids: dict[Provider, tuple[str, ...]] = Field(min_length=1)
+
+    @field_validator("ids")
+    @classmethod
+    def require_ids(cls, value: dict[str, tuple[str, ...]]) -> dict[str, tuple[str, ...]]:
+        if any(not ids or any(not item.strip() for item in ids) for ids in value.values()):
+            raise ValueError("Each listed cloud needs at least one nonempty model ID")
+        return value
+
+
+class ModelIndex(Model):
+    """Curated shared model names (catalogs/models.json). Matches are never inferred."""
+
+    schema_version: Literal[1] = 1
+    models: dict[str, ModelFamily] = {}
+
+    @field_validator("models")
+    @classmethod
+    def unique_ids(cls, value: dict[str, ModelFamily]) -> dict[str, ModelFamily]:
+        owners: dict[tuple[str, str], str] = {}
+        for name, family in value.items():
+            if not name or name != name.strip().lower():
+                raise ValueError(f"Shared model names must be lowercase: {name!r}")
+            for provider, ids in family.ids.items():
+                for model_id in ids:
+                    if (provider, model_id) in owners:
+                        raise ValueError(
+                            f"{provider} model {model_id} is listed under both "
+                            f"{owners[provider, model_id]} and {name}"
+                        )
+                    owners[provider, model_id] = name
+        return value
