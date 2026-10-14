@@ -4,10 +4,11 @@ from pathlib import Path
 from urllib.error import HTTPError
 
 import pytest
+from pydantic import ValidationError
+
 from geofence_ai import Catalog, ModelIndex, Policy, jurisdiction, report
 from geofence_ai.cache import initialize
 from geofence_ai.cli import run
-from pydantic import ValidationError
 
 NOW = datetime(2026, 10, 14, 12, tzinfo=UTC)
 CATALOGS = Path(__file__).resolve().parents[2] / "catalogs"

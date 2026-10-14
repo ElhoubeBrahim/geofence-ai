@@ -4,6 +4,7 @@ from pathlib import Path
 
 import pytest
 import yaml
+
 from geofence_ai import Catalog, Policy, discovery_report, jurisdiction, report
 from geofence_ai.cli import colorize, main, run
 from geofence_ai.constants import EU_COUNTRIES

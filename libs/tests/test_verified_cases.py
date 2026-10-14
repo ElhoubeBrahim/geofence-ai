@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 
 import pytest
+
 from geofence_ai import Catalog, Policy, discovery_report, jurisdiction, report
 
 ROOT = Path(__file__).resolve().parents[2]

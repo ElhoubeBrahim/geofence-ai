@@ -22,7 +22,6 @@ Tests and pre-commit checks run in separate workflows.
 ## Layout
 
 ```text
-apps/web/                         Next.js application
 catalogs/                         Canonical provider catalogs
 libs/pyproject.toml               Python packaging and executable entry points
 libs/src/geofence_ai/             Importable library and CLI
@@ -30,10 +29,11 @@ libs/tests/                       Python regression tests
 scripts/                          Catalog builder (build_catalogs.py)
 tests/fixtures/                   Rule cases and hand-verified decisions
 examples/                         User-facing JSON/YAML policies
-docs/                             Command reference and cloud coverage
+docs/                             Command reference, decision rules and cloud coverage
+assets/                           Logo, banners and social preview
 ```
 
-Root npm scripts forward to `apps/web`. The Python package reads external catalog files. Use
+The Python package reads external catalog files. Use
 `geofence --catalog-dir ./catalogs search --jurisdiction EU` for local development.
 
 ## Library and CLI boundaries
@@ -83,5 +83,6 @@ snapshot, quantized build or variant).
 
 Catalog changes need official source links, honest observation dates and explicit boundaries.
 Do not infer processing/storage residency from region names alone.
-Update [coverage](docs/providers.md) when adding models/modes, and add regression cases.
+Update [coverage](docs/providers.md) when adding models/modes, and add
+[verified cases](tests/fixtures/README.md) for decisions you checked by hand.
 Never commit tokens, cloud credentials or customer data. Contributions use Apache-2.0.
