@@ -7,6 +7,7 @@ import yaml
 
 from geofence_ai import Catalog, Policy, discovery_report, jurisdiction, report
 from geofence_ai.cli import main, run
+from geofence_ai.constants import EU_COUNTRIES
 
 NOW = datetime(2026, 10, 14, 12, tzinfo=UTC)
 CATALOGS = Path(__file__).resolve().parents[2] / "catalogs"
@@ -23,6 +24,38 @@ def test_root_catalog_has_sourced_placements(provider):
     assert placements
     assert all(item.evidence for item in placements)
     assert all(item.availability == "listed" for item in placements)
+
+
+def test_catalog_covers_provider_matrices_and_source_blockers():
+    catalog = Catalog.load_directory(CATALOGS)
+    model_counts = {
+        provider: len({item.model_id for item in catalog.search(provider=provider)})
+        for provider in ("azure", "aws", "gcp")
+    }
+    assert model_counts == {"azure": 105, "aws": 141, "gcp": 97}
+
+    azure_apac = [
+        item
+        for item in catalog.search(provider="azure")
+        if item.deployment_type.startswith("DataZone")
+        and item.source_region
+        in {"australiaeast", "japaneast", "koreacentral", "southeastasia", "southindia"}
+    ]
+    assert azure_apac
+    assert all(item.processing.scope == "unknown" for item in azure_apac)
+
+    aws_unmapped = [
+        item for item in catalog.search(provider="aws") if item.deployment_type == "GEO"
+    ]
+    assert len(aws_unmapped) == 39
+    assert all(item.processing.scope == "unknown" for item in aws_unmapped)
+
+    gcp = catalog.search("gemini-3.8-flash", provider="gcp")
+    assert any(
+        item.source_region == "eu" and item.processing.countries == tuple(sorted(EU_COUNTRIES))
+        for item in gcp
+    )
+    assert any(item.source_region == "global" and item.processing.scope == "global" for item in gcp)
 
 
 @pytest.mark.parametrize("output", ["json", "yaml", "text"])
@@ -86,7 +119,11 @@ def test_storage_is_not_inferred_and_stale_catalog_is_unknown():
 
 
 def test_azure_only_lists_supported_modes():
-    placements = Catalog.load_directory(CATALOGS).search("gpt-5", provider="azure")
+    placements = tuple(
+        item
+        for item in Catalog.load_directory(CATALOGS).search("gpt-5", provider="azure")
+        if item.model_id == "gpt-5"
+    )
     assert not any(item.deployment_type == "Standard" for item in placements)
     assert any(item.deployment_type == "GlobalStandard" for item in placements)
 
@@ -125,7 +162,12 @@ def test_processing_discovery_not_entry_region():
         if item.placement.source_region in ("southeastasia", "ap-southeast-1")
     ]
     assert singapore_entries
-    assert all(item.decision.status != "ALLOWED" for item in singapore_entries)
+    assert any(item.decision.status == "ALLOWED" for item in singapore_entries)
+    assert all(
+        item.decision.status != "ALLOWED"
+        for item in singapore_entries
+        if item.placement.processing.countries != ("SG",)
+    )
 
 
 @pytest.mark.parametrize("output", ["json", "yaml", "text"])
@@ -145,9 +187,13 @@ def test_discovery_cli_formats(capsys, monkeypatch, output):
         assert value["geography_basis"] == "processing"
         assert value["policy"]["models"] == []
         assert value["policy"]["providers"] == ["azure", "aws", "gcp"]
-        assert [(item["provider"], item["model_id"]) for item in value["matches"]] == [
-            ("gcp", "gemini-2.5-flash"),
-        ]
+        matches = [(item["provider"], item["model_id"]) for item in value["matches"]]
+        assert ("gcp", "gemini-2.5-flash") in matches
+        assert all(
+            placement["placement"]["processing"]["countries"] == ["SG"]
+            for item in value["matches"]
+            for placement in item["placements"]
+        )
         assert value["unknown"]
         assert value["excluded"]
 

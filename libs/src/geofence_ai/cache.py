@@ -11,7 +11,7 @@ from .models import CatalogSource
 
 REPOSITORY = "ElhoubeBrahim/geofence-ai"
 DEFAULT_REF = "main"
-MAX_DOWNLOAD_BYTES = 5 * 1024 * 1024
+MAX_DOWNLOAD_BYTES = 16 * 1024 * 1024
 DOWNLOAD_TIMEOUT_SECONDS = 15
 
 

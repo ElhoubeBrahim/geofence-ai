@@ -61,7 +61,7 @@ def report(catalog: Catalog, policy: Policy, *, now: datetime | None = None) -> 
         "summary": counts,
         "missing_models": missing,
         "model_statuses": model_statuses,
-        "coverage": "Curated catalog; missing entries do not establish unavailability.",
+        "coverage": "Provider catalog snapshot with per-placement evidence.",
         "results": results,
     }
 
@@ -147,7 +147,7 @@ def discovery_report(
         "policy": policy.model_dump(mode="json"),
         "status": status,
         "summary": counts,
-        "coverage": "Curated catalog; no match does not establish worldwide unavailability.",
+        "coverage": "Provider catalog snapshot with per-placement evidence.",
         "matches": list(groups["ALLOWED"].values()),
         "unknown": list(groups["UNKNOWN"].values()),
         "excluded": list(groups["BLOCKED"].values()),

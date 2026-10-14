@@ -110,7 +110,7 @@ def run(argv: list[str] | None = None) -> int:
                     f"entry={item.source_region} {item.deployment_type} "
                     f"processing={item.processing.scope} {','.join(item.processing.countries)}"
                 )
-            print(f"{len(placements)} placements; curated catalog, not exhaustive")
+            print(f"{len(placements)} placements")
             print(
                 "Entry region does not guarantee processing residency; use --jurisdiction to check."
             )

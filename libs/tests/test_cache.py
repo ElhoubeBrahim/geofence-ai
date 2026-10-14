@@ -5,11 +5,15 @@ from urllib.error import URLError
 import pytest
 
 from geofence_ai import Catalog, CatalogSource
-from geofence_ai.cache import initialize
+from geofence_ai.cache import MAX_DOWNLOAD_BYTES, initialize
 from geofence_ai.cli import run
 
 CATALOGS = Path(__file__).resolve().parents[2] / "catalogs"
 COMMIT = "a" * 40
+
+
+def test_provider_catalogs_fit_download_limit():
+    assert all(path.stat().st_size < MAX_DOWNLOAD_BYTES for path in CATALOGS.glob("*.json"))
 
 
 def downloader(url):

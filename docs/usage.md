@@ -267,7 +267,7 @@ JSON and YAML contain the same information. Reports go to stdout; errors go to s
 
 Discovery reports contain `matches`, `unknown` and `excluded` groups. Check reports contain
 individual `results`, `model_statuses` and `missing_models`. Both include the evaluated policy,
-evaluation time, placement counts and catalog coverage notice.
+evaluation time, placement counts and catalog snapshot note.
 
 `source_region` identifies the entry region. `processing` identifies its documented processing
 boundary. `evidence` contains source URLs, observation dates and descriptions of supported claims.
@@ -324,7 +324,6 @@ catalog prepared with `init` or selected with `--catalog-dir`.
 | Snapshot | Serialized catalog with `schema_version`, `placements` and optional `provenance`. |
 | Evidence | A dated source supporting availability, processing or storage claims. |
 
-Catalog coverage is limited; missing entries do not establish worldwide unavailability.
 The evaluator checks supplied country rules, not which laws apply or whether a workload is legally
 compliant. It does not enforce geography or verify runtime routing.
-See [cloud coverage and limitations](providers.md) before relying on a result.
+See [provider catalog notes](providers.md) before relying on a result.

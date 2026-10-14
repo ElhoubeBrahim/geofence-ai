@@ -23,10 +23,10 @@ geofence search --jurisdiction EU --format json > eu.json
 ```
 
 Run `geofence init --refresh` to update your local catalog. Search and checks run offline.
-Results depend on catalog coverage and evidence freshness; they do not certify legal compliance.
+Results depend on evidence freshness and do not certify legal compliance.
 
 - [Command reference and policy files](docs/usage.md)
-- [Cloud coverage and limitations](docs/providers.md)
+- [Provider catalog notes](docs/providers.md)
 - [Python library](libs/README.md)
 - [Example policies](examples/README.md) · [Contributing](CONTRIBUTING.md)
 
