@@ -28,16 +28,6 @@ geofence search --jurisdiction EU --format json > eu.json
 Run `geofence init --refresh` to update your local catalog. Search and checks run offline.
 Results depend on evidence freshness and do not certify legal compliance.
 
-## Where processing happens
-
-The region you call is often not where your prompts are processed. Global deployments can run
-anywhere, and some locations don't document their boundary at all:
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/processing-boundaries-dark.svg">
-  <img alt="Share of cataloged placements per cloud by processing boundary: one country, country group, global or undocumented" src="assets/charts/processing-boundaries-light.svg" width="640">
-</picture>
-
 ## Learn more
 
 - [Command reference and policy files](docs/usage.md)

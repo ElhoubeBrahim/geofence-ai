@@ -3,9 +3,8 @@ from datetime import datetime
 from pathlib import Path
 
 import pytest
-from pydantic import ValidationError
-
 from geofence_ai import Boundary, Catalog, Placement, Policy, evaluate, jurisdiction
+from pydantic import ValidationError
 
 FIXTURES = Path(__file__).resolve().parents[2] / "tests" / "fixtures"
 CORPUS = json.loads((FIXTURES / "policy-cases.json").read_text())

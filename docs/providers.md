@@ -16,6 +16,16 @@ Catalog observation dates describe when documentation was checked, not a live de
 guarantee. Availability can also depend on account eligibility, quotas, preview access, terms,
 and provider-side lifecycle state.
 
+## How the catalog is built
+
+The catalog is rebuilt from the providers' documentation every day and reviewed before it reaches
+you. Searches and checks then run entirely on your machine.
+
+![Provider docs are rebuilt daily into a catalog, tested and reviewed as a pull request, merged to main, then downloaded with geofence init for offline checks](images/catalog-pipeline.svg)
+
+A provider that fails to rebuild does not block the others, and the previous catalog stays in
+place until a rebuilt one passes the tests and review.
+
 ## Azure
 
 Availability is recorded for every supported cell in Microsoft's standard, provisioned-managed

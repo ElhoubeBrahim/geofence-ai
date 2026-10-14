@@ -28,6 +28,10 @@ is `BLOCKED`.
 a global inference profile can be processed anywhere. Geofence only ever judges the processing
 boundary.
 
+The same entry region can lead to very different boundaries. Under an EU processing policy:
+
+![Under an EU policy, a request entering eu-west-3 is blocked through a global profile and allowed through the EU geographic profile or an in-region deployment](images/entry-vs-processing.svg)
+
 ## The checks, in order
 
 Each placement is checked against every rule. Reasons are collected, not short-circuited, so
@@ -49,11 +53,7 @@ a report lists everything that is wrong with a placement.
 
 ### Combining reasons
 
-| Placement has… | Decision |
-| --- | --- |
-| Any blocking reason | `BLOCKED` |
-| No blocking reason but anything unresolved | `UNKNOWN` |
-| Neither | `ALLOWED` |
+![Every check runs and records reasons; any blocking reason gives BLOCKED, otherwise anything unresolved gives UNKNOWN, otherwise ALLOWED](images/decision-flow.svg)
 
 A known violation outranks missing information: a global placement with stale evidence is still
 `BLOCKED`, because it would be blocked whatever the fresh evidence said.
@@ -85,6 +85,8 @@ datacenters.
 A placement passes only if **all** its possible processing countries are permitted. Processing in
 "France or Germany" passes a `[FR, DE]` policy. It fails a `FR` policy, because it may run in
 Germany.
+
+![A placement that may run in FR or DE is allowed under an FR+DE or EU policy and blocked under an FR-only policy](images/country-comparison.svg)
 
 ## How the catalog derives each boundary
 

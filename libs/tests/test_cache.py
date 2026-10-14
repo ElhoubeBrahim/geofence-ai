@@ -3,7 +3,6 @@ from pathlib import Path
 from urllib.error import URLError
 
 import pytest
-
 from geofence_ai import Catalog, CatalogSource
 from geofence_ai.cache import MAX_DOWNLOAD_BYTES, initialize
 from geofence_ai.cli import run

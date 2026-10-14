@@ -4,11 +4,10 @@ from pathlib import Path
 
 import pytest
 import yaml
-
 from geofence_ai import Catalog, Policy, discovery_report, jurisdiction, report
-from geofence_ai.report import text_report
 from geofence_ai.cli import colorize, main, run
 from geofence_ai.constants import EU_COUNTRIES
+from geofence_ai.report import text_report
 
 NOW = datetime(2026, 10, 14, 12, tzinfo=UTC)
 CATALOGS = Path(__file__).resolve().parents[2] / "catalogs"
