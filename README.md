@@ -26,8 +26,9 @@ Run `geofence init --refresh` to update your local catalog. Search and checks ru
 Results depend on evidence freshness and do not certify legal compliance.
 
 - [Command reference and policy files](docs/usage.md)
+- [How decisions are made](docs/decisions.md)
 - [Provider catalog notes](docs/providers.md)
 - [Python library](libs/README.md)
-- [Example policies](examples/README.md) · [Contributing](CONTRIBUTING.md)
+- [Example policies](examples/README.md) · [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
 Licensed under [Apache-2.0](LICENSE).
