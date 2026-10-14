@@ -1,0 +1,4 @@
+providers: [gcp]
+models: [gemini-3.8-flash]
+processing: EU
+max_age_days: 7

@@ -15,17 +15,3 @@ repos:
       - id: ruff
         args: [--fix]
       - id: ruff-format
-  - repo: local
-    hooks:
-      - id: js-lint
-        name: JavaScript library lint
-        entry: npm --prefix libs/js run lint
-        language: system
-        files: ^libs/js/.*\.(ts|mjs)$
-        pass_filenames: false
-      - id: js-typecheck
-        name: JavaScript library types
-        entry: npm --prefix libs/js run typecheck
-        language: system
-        files: ^libs/js/.*\.ts$
-        pass_filenames: false

@@ -1,0 +1,41 @@
+{
+  "providers": [
+    "gcp"
+  ],
+  "models": [
+    "gemini-3.8-flash"
+  ],
+  "processing": {
+    "scope": "geography",
+    "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "HR",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HU",
+      "IE",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+    ]
+  },
+  "max_age_days": 7
+}

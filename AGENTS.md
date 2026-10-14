@@ -10,8 +10,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Repository layout
 
-- `libs/python` and `libs/js` are independently packaged libraries.
+- `libs/` is the Python package; source is under `libs/src/geofence_ai` and tests under `libs/tests`.
 - `apps/web` contains the Next.js application and its configuration and lockfile.
 - Next.js guides are under `apps/web/node_modules/next/dist/docs/` after installing web dependencies.
-- Shared fixtures are under `tests/fixtures`; each library keeps its own tests.
+- Regression fixtures are under `tests/fixtures`; catalog data is under `catalogs/`.
 - Root npm scripts forward to `apps/web`. Install dependencies inside the relevant package.

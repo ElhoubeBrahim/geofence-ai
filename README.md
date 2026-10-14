@@ -1,22 +1,33 @@
 # Geofence AI
 
-Check AI model placements against processing and storage geography rules.
-Runs offline using bundled Azure, AWS and GCP catalogs. No cloud credentials required.
+Find AI model deployments that satisfy your processing geography rules across Azure, AWS and GCP.
+Reports distinguish the entry region from the processing boundary and include supporting sources.
+
+## Quick start
+
+Requires Python 3.11+. From the repository root:
 
 ```sh
-python -m pip install ./libs/python
-geofence search gemini --cloud gcp
-geofence check --cloud gcp --model gemini-2.5-flash --jurisdiction EU
-geofence check --policy examples/eu.policy.yaml --format json
+python -m pip install ./libs
+geofence init
+geofence search --jurisdiction EU
 ```
 
-Reports support `text`, `json` and `yaml`, with decisions, reasons and dated sources.
-The catalog is curated, not exhaustive; missing or insufficient evidence returns `UNKNOWN`.
-A decision checks your geography rules, not overall legal compliance.
+This finds cataloged models with documented EU-only processing. No cloud credentials are needed.
 
-- [CLI and policies](docs/usage.md)
-- [Catalog coverage and cloud limitations](docs/providers.md)
-- [Python library](libs/python/README.md) · [JavaScript library](libs/js/README.md)
-- [Contributing](CONTRIBUTING.md)
+Check a specific model or save a report:
+
+```sh
+geofence check --cloud gcp --model gemini-3.8-flash --jurisdiction EU
+geofence search --jurisdiction EU --format json > eu.json
+```
+
+Run `geofence init --refresh` to update your local catalog. Search and checks run offline.
+Results depend on catalog coverage and evidence freshness; they do not certify legal compliance.
+
+- [Command reference and policy files](docs/usage.md)
+- [Cloud coverage and limitations](docs/providers.md)
+- [Python library](libs/README.md)
+- [Example policies](examples/README.md) · [Contributing](CONTRIBUTING.md)
 
 Licensed under [Apache-2.0](LICENSE).
