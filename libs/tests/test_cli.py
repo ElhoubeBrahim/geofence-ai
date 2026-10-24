@@ -1,5 +1,5 @@
 import json
-from datetime import UTC, datetime
+from datetime import timedelta
 from pathlib import Path
 
 import pytest
@@ -10,8 +10,12 @@ from geofence_ai.cli import colorize, main, run
 from geofence_ai.constants import EU_COUNTRIES
 from geofence_ai.report import text_report
 
-NOW = datetime(2026, 10, 14, 12, tzinfo=UTC)
 CATALOGS = Path(__file__).resolve().parents[2] / "catalogs"
+NOW = max(
+    evidence.observed_at
+    for item in Catalog.load_directory(CATALOGS).snapshot.placements
+    for evidence in item.evidence
+)
 
 
 @pytest.fixture(autouse=True)
@@ -135,7 +139,7 @@ def test_storage_is_not_inferred_and_stale_catalog_is_unknown():
         report(
             catalog,
             policy.model_copy(update={"storage": None}),
-            now=datetime(2026, 11, 14, tzinfo=UTC),
+            now=NOW + timedelta(days=31),
         )["status"]
         == "UNKNOWN"
     )
@@ -243,7 +247,7 @@ def test_discovery_unknown_stale_and_query_filters():
     missing = discovery_report(catalog, policy, "absent", now=NOW)
     assert missing["status"] == "UNKNOWN"
     assert not missing["matches"]
-    stale = discovery_report(catalog, policy, now=datetime(2026, 11, 14, tzinfo=UTC))
+    stale = discovery_report(catalog, policy, now=NOW + timedelta(days=31))
     assert stale["status"] == "UNKNOWN"
     assert not stale["matches"]
     gemini = discovery_report(catalog, policy, "GEMINI", now=NOW)

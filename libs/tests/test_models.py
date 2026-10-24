@@ -1,5 +1,4 @@
 import json
-from datetime import UTC, datetime
 from pathlib import Path
 from urllib.error import HTTPError
 
@@ -10,8 +9,12 @@ from geofence_ai import Catalog, ModelIndex, Policy, jurisdiction, report
 from geofence_ai.cache import initialize
 from geofence_ai.cli import run
 
-NOW = datetime(2026, 10, 14, 12, tzinfo=UTC)
 CATALOGS = Path(__file__).resolve().parents[2] / "catalogs"
+NOW = max(
+    evidence.observed_at
+    for item in Catalog.load_directory(CATALOGS).snapshot.placements
+    for evidence in item.evidence
+)
 
 
 @pytest.fixture(scope="module")
