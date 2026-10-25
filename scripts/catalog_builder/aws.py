@@ -4,7 +4,8 @@ import re
 from pathlib import Path
 
 from .common import Context, boundary, placement, supported
-from .html import parse_tables, row_text
+from .html import row_text
+from .markdown import parse_tables
 
 USERGUIDE = "https://docs.aws.amazon.com/bedrock/latest/userguide/"
 SOURCE = USERGUIDE + "models-region-compatibility.html"
@@ -47,18 +48,27 @@ COUNTRIES = {
     "us-west-1": "US",
     "us-west-2": "US",
 }
+UNLINKED = {
+    "Ray V2:0": ("model-card-luma-ai-ray2.html", None),
+    "Rerank": ("rerank-supported.html", "amazon.rerank-v1:0"),
+}
 REGION = re.compile(r"\b((?:af|ap|ca|eu|il|me|mx|sa|us)-(?:gov-)?[a-z]+-\d)\b")
 GEO_PROFILE = re.compile(r"\b((?:us-gov|us|eu|apac|jp|au|in|ca)\.[a-z0-9][a-z0-9._:-]*)\b", re.I)
 GLOBAL_PROFILE = re.compile(r"\b(global\.[a-z0-9][a-z0-9._:-]*)\b", re.I)
 
 
 def card_url(href: str) -> str:
-    return USERGUIDE + Path(href).name
+    return USERGUIDE + Path(href).stem + ".html"
+
+
+def markdown_url(url: str) -> str:
+    """Every user guide page has a Markdown twin, steadier to parse; evidence cites the HTML."""
+    return url.removesuffix(".html") + ".md"
 
 
 def _card(ctx: Context, href: str, caption: str):
     """Read model IDs per endpoint and geographic source->destination mappings from a card."""
-    tables = parse_tables(ctx.fetch(card_url(href)))
+    tables = parse_tables(ctx.fetch(markdown_url(card_url(href))))
     program = next(
         (t for t in tables if t["rows"] and "Model ID" in row_text(t["rows"][0])),
         None,
@@ -99,6 +109,13 @@ def _card(ctx: Context, href: str, caption: str):
     if not fallback and global_ids:
         fallback = global_ids[0].split(".", 1)[1]
     return by_endpoint, geo_map, global_ids, fallback
+
+
+def _documented(ctx: Context, href: str, model_id: str):
+    """A model with no card: In-Region only, under the ID its documentation page lists."""
+    if model_id not in ctx.fetch(markdown_url(card_url(href))):
+        return None
+    return {"bedrock-runtime": model_id}, {}, [], model_id
 
 
 def _entries(column, region, endpoint, geo_map, global_ids, caption, unmapped_geo):
@@ -156,12 +173,23 @@ def build(ctx: Context) -> list[dict]:
     placements = []
     unresolved: list[str] = []
     unmapped_geo: list[str] = []
-    for table in parse_tables(ctx.fetch(SOURCE)):
+    skipped: list[str] = []
+    for table in parse_tables(ctx.fetch(markdown_url(SOURCE))):
         caption, href = table["caption"], table["href"]
-        if not caption or not href or not table["rows"]:
+        if not caption or not table["rows"]:
             continue
+        documented = None
+        if not href:
+            if caption not in UNLINKED:
+                skipped.append(caption)
+                continue
+            href, documented = UNLINKED[caption]
         header = row_text(table["rows"][0])
-        by_endpoint, geo_map, global_ids, fallback = _card(ctx, href, caption)
+        card = _documented(ctx, href, documented) if documented else _card(ctx, href, caption)
+        if card is None:
+            skipped.append(f"{caption} ({documented} no longer on {card_url(href)})")
+            continue
+        by_endpoint, geo_map, global_ids, fallback = card
         for row in map(row_text, table["rows"][1:]):
             match = REGION.search(row[0]) if row else None
             if not match:
@@ -199,6 +227,11 @@ def build(ctx: Context) -> list[dict]:
         ctx.warnings.append(
             f"AWS: skipped {len(unresolved)} matrix cells with no resolvable model ID: "
             + "; ".join(sorted(set(unresolved)))
+        )
+    if skipped:
+        ctx.warnings.append(
+            "AWS: matrix tables skipped because no model card or documented model ID was found "
+            "(add them to UNLINKED in aws.py if they are still offered): " + "; ".join(skipped)
         )
     if unmapped_geo:
         ctx.warnings.append(

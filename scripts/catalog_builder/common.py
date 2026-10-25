@@ -16,8 +16,8 @@ USER_AGENT = "geofence-ai-catalog-builder (+https://github.com/ElhoubeBrahim/geo
 class Fetcher:
     """Download documentation pages, optionally saving or replaying them from a cache directory.
 
-    Cached pages live at ``<cache_dir>/<host>/<path>.html`` so a run can be inspected or replayed
-    with ``--offline``.
+    Cached pages live at ``<cache_dir>/<host>/<path>.html`` (``.md`` for Markdown pages) so a run
+    can be inspected or replayed with ``--offline``.
     """
 
     def __init__(self, cache_dir: Path | None = None, *, offline: bool = False) -> None:
@@ -30,8 +30,9 @@ class Fetcher:
     def cache_path(self, url: str) -> Path:
         parsed = urlparse(url)
         path = Path(parsed.netloc) / parsed.path.strip("/")
-        if path.suffix != ".html":
-            path = path.with_name(path.name + ".html")
+        suffix = ".md" if "accept=text/markdown" in parsed.query else ".html"
+        if path.suffix not in (".html", ".md"):
+            path = path.with_name(path.name + suffix)
         return self.cache_dir / path
 
     def __call__(self, url: str) -> str:
@@ -54,7 +55,10 @@ class Fetcher:
 
     @staticmethod
     def _download(url: str, attempts: int = 3) -> str:
-        request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
+        accept = (
+            "text/markdown" if url.endswith(".md") or "accept=text/markdown" in url else "text/html"
+        )
+        request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
         for attempt in range(1, attempts + 1):
             try:
                 with urlopen(request, timeout=30) as response:

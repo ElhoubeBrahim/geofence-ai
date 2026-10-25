@@ -1,12 +1,16 @@
 """Azure AI Foundry models sold directly by Azure: one availability matrix per deployment type."""
 
 from .common import EU, Context, boundary, placement, supported
-from .html import parse_tables, row_text
+from .html import row_text
+from .markdown import parse_tables
 
 SOURCE = (
     "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/"
     "models-sold-directly-by-azure-region-availability"
 )
+# The same page as Markdown, which is steadier to parse than the rendered HTML. Evidence still
+# cites SOURCE, the page people read.
+MARKDOWN = SOURCE + "?accept=text/markdown"
 
 # Azure region -> ISO country. Add new regions here when Microsoft adds them to the matrix;
 # unmapped regions are recorded with an unknown processing boundary and reported as warnings.
@@ -89,7 +93,7 @@ def _processing(heading: str, region: str) -> tuple[dict, str]:
 def build(ctx: Context) -> list[dict]:
     placements = []
     unmapped = set()
-    for table in parse_tables(ctx.fetch(SOURCE)):
+    for table in parse_tables(ctx.fetch(MARKDOWN)):
         heading = table["headings"].get("h2")
         mode = MODES.get(heading)
         if not mode or not table["rows"]:
