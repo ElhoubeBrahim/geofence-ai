@@ -2,6 +2,7 @@
 
 import re
 
+from . import markdown
 from .common import EU, Context, boundary, placement, supported
 from .html import parse_tables, row_text
 
@@ -9,6 +10,10 @@ LOCATIONS = "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reso
 RESIDENCY = (
     "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency"
 )
+# Google publishes each page as Markdown at "<page>.md.txt"; evidence still cites the page.
+# Only the residency matrix uses it: the locations Markdown drops the "Supported" marks, which the
+# HTML page draws as icons, so locations are still read from HTML.
+RESIDENCY_MARKDOWN = RESIDENCY + ".md.txt"
 
 # Endpoint location -> ISO country. "us" and "eu" are multi-regions handled separately.
 COUNTRIES = {
@@ -85,7 +90,8 @@ def model_ids(name: str, *, allow_display_name: bool = True, derived: dict | Non
         return list(ALIASES[name])
     if not allow_display_name:
         return []
-    clean = re.sub(r"^Anthropic's\s+", "", name, flags=re.I)
+    # The residency matrix has repeated the prefix ("Anthropic's Anthropic's Claude …").
+    clean = re.sub(r"^(?:Anthropic's\s+)+", "", name, flags=re.I)
     clean = re.sub(r"\s+on Google Cloud(?:\s+\(deprecated\))?$", "", clean, flags=re.I)
     slug = re.sub(r"[^a-z0-9]+", "-", clean.lower()).strip("-")
     if derived is not None:
@@ -100,7 +106,7 @@ def _location(header: str) -> str | None:
 
 def _residency(ctx: Context) -> set[tuple[str, str]]:
     supported_pairs = set()
-    for table in parse_tables(ctx.fetch(RESIDENCY)):
+    for table in markdown.parse_tables(ctx.fetch(RESIDENCY_MARKDOWN)):
         if not table["rows"]:
             continue
         header = row_text(table["rows"][0])

@@ -16,8 +16,8 @@ USER_AGENT = "geofence-ai-catalog-builder (+https://github.com/ElhoubeBrahim/geo
 class Fetcher:
     """Download documentation pages, optionally saving or replaying them from a cache directory.
 
-    Cached pages live at ``<cache_dir>/<host>/<path>.html`` (``.md`` for Markdown pages) so a run
-    can be inspected or replayed with ``--offline``.
+    Cached pages live at ``<cache_dir>/<host>/<path>.html`` (``.md`` or ``.md.txt`` for Markdown
+    pages) so a run can be inspected or replayed with ``--offline``.
     """
 
     def __init__(self, cache_dir: Path | None = None, *, offline: bool = False) -> None:
@@ -31,7 +31,7 @@ class Fetcher:
         parsed = urlparse(url)
         path = Path(parsed.netloc) / parsed.path.strip("/")
         suffix = ".md" if "accept=text/markdown" in parsed.query else ".html"
-        if path.suffix not in (".html", ".md"):
+        if path.suffix not in (".html", ".md", ".txt"):
             path = path.with_name(path.name + suffix)
         return self.cache_dir / path
 
@@ -55,9 +55,8 @@ class Fetcher:
 
     @staticmethod
     def _download(url: str, attempts: int = 3) -> str:
-        accept = (
-            "text/markdown" if url.endswith(".md") or "accept=text/markdown" in url else "text/html"
-        )
+        markdown = url.endswith((".md", ".md.txt")) or "accept=text/markdown" in url
+        accept = "text/markdown" if markdown else "text/html"
         request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
         for attempt in range(1, attempts + 1):
             try:
@@ -96,6 +95,8 @@ def supported(value: str) -> bool:
         # AWS marks available models with a scheduled retirement as just "EOL: <date>".
         or re.match(r"eol:\s*\d{4}-\d{2}-\d{2}", low) is not None
         or value == "✅"
+        # The Google Cloud data-residency Markdown marks supported cells "Yes".
+        or low == "yes"
     )
 
 
