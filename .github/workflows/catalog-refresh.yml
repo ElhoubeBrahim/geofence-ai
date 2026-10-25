@@ -79,7 +79,11 @@ jobs:
 
       - name: Report pull request
         if: steps.pr.outputs.pull-request-number
-        run: echo "PR #${{ steps.pr.outputs.pull-request-number }} ${{ steps.pr.outputs.pull-request-operation }}" >> "$GITHUB_STEP_SUMMARY"
+        env:
+          NUMBER: ${{ steps.pr.outputs.pull-request-number }}
+          OPERATION: ${{ steps.pr.outputs.pull-request-operation }}
+        run: |
+          echo "PR #$NUMBER $OPERATION" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Fail if a provider could not be rebuilt
         if: steps.build.outcome == 'failure'
