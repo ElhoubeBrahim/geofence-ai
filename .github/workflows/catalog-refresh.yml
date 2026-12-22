@@ -4,8 +4,8 @@ name: Catalog refresh
 # or evidence dates are getting old, open (or update) a single pull request for review.
 
 on:
-  # schedule:
-  #  - cron: "23 4 * * *"
+  schedule:
+    - cron: "23 4 * * *"
   workflow_dispatch:
     inputs:
       restamp:
