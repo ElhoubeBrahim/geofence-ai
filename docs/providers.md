@@ -29,13 +29,14 @@ place until a rebuilt one passes the tests and review.
 ## Azure
 
 Availability is recorded for every supported cell in Microsoft's standard, provisioned-managed
-and batch matrices. Global deployment types have a global processing boundary. US and EU Data
-Zone entries use the documented US and EU member-country boundaries. Standard and Regional
-Provisioned Managed entries use the country containing the selected Azure region.
+and batch matrices. Global deployment types have a global processing boundary. US Data
+Zone entries stay in the US; EU Data Zone entries use Microsoft's EU Data Boundary (the EU plus CH,
+IS, LI and NO). Standard and Regional Provisioned Managed entries use every country of the selected
+region's Azure geography.
 
-Microsoft describes APAC Data Zone processing as occurring in an Asia Pacific nation, but does
-not publish a stable country set that maps cleanly to this catalog's explicit-country schema.
-Those APAC Data Zone placements are included with an `unknown` processing boundary. Storage
+Microsoft does not list the countries of its APAC Data Zone, only that it covers several Asia Pacific
+regions. Those placements are recorded with every `APAC` country, so they pass only a rule that
+accepts all of Asia Pacific. Storage
 remains `unknown` because resource/storage configuration is separate from inference placement.
 
 Source: [model/version/SKU/region availability and processing rules](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability).
@@ -49,10 +50,12 @@ have a global processing boundary. Runtime and Mantle availability are recorded 
 their model IDs or endpoint support differ. Legacy EOL dates are captured when the regional
 matrix exposes them.
 
-The consolidated matrix currently marks 44 geographic source/model rows as supported while the
-linked model cards omit a matching source-to-destination profile mapping. These rows are retained
-with deployment type `GEO` and an `unknown` processing boundary. They affect Nova Micro, selected
-Claude profiles (including GovCloud rows), GPT-5.4/5.5, Pegasus 1.5, Grok 4.6 and GLM 5.3.
+The consolidated matrix marks some geographic source/model rows as supported while the linked model
+cards omit a matching source-to-destination profile mapping. These rows are retained with deployment
+type `GEO`. From US Regions, including GovCloud, they are recorded as US, and from Asia Pacific
+Regions as every `APAC` country, because AWS documents that those requests stay in their geography.
+From other Regions the boundary is `unknown`, with the source Region's
+country as a known minimum.
 Storage is not inferred from either the source or destination Regions.
 
 Sources: [regional model availability](https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html)
@@ -62,8 +65,9 @@ and the model cards linked from each availability matrix.
 
 The endpoint matrices for Google, partner and open models are joined to Google's model-specific
 data-residency matrices. Global endpoints have a global processing boundary. A US/EU multi-region
-or regional endpoint receives a country boundary only when the matching residency table explicitly
-supports that model/location; otherwise its processing boundary is `unknown`. Partner display
+or regional endpoint receives a country boundary only when the matching residency table ticks that
+model and location; a US or EU multi-region tick also covers the regions inside it. A model offered
+without a tick has no residency guarantee, so its processing boundary is `global`. Partner display
 names are resolved to the invocation IDs published on their model cards.
 
 The location matrix names Chirp 3 HD Voices and Instant Custom Voice without a single fixed model

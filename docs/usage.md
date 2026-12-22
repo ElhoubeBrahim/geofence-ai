@@ -206,10 +206,10 @@ geofence models [QUERY] [--cloud CLOUD] [--format FORMAT] [--catalog-dir DIRECTO
 ```
 
 ```console
-$ geofence models sonnet-4-5
-claude-sonnet-4-5 (anthropic)
-  aws    anthropic.claude-sonnet-4-5-20250929-v1:0  (53 placements)
-  gcp    claude-sonnet-4-5  (4 placements)
+$ geofence models sonnet-4-6
+claude-sonnet-4-6 (anthropic)
+  aws    anthropic.claude-sonnet-4-6  (53 placements)
+  gcp    claude-sonnet-4-6  (4 placements)
   azure  not offered
 ```
 
@@ -247,8 +247,10 @@ max_age_days: 7
 | `storage` | Permitted at-rest boundary. Needs separate storage evidence. | Not checked. |
 | `max_age_days` | Nonnegative age limit for required evidence, in days. | `7` |
 
-Geography shortcuts accept `EU`, `EEA`, `UK`, `GLOBAL` or a two-letter country code such as `FR`.
-`EU` covers the 27 member countries; `EEA` adds Iceland, Liechtenstein and Norway; `UK` aliases `GB`.
+Geography shortcuts accept `EU`, `EEA`, `APAC`, `UK`, `GLOBAL` or a two-letter country code such as `FR`.
+`EU` covers the 27 member countries; `EEA` adds Iceland, Liechtenstein and Norway;
+`APAC` covers the Asia Pacific countries with an Azure, AWS or Google Cloud region (AU, HK, ID, IN, JP,
+KR, MY, NZ, SG, TH and TW); `UK` aliases `GB`.
 `GLOBAL` permits unrestricted geography, but availability and evidence checks still apply.
 
 To define a custom country group, use an explicit boundary:

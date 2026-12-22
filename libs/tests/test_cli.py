@@ -7,7 +7,7 @@ import yaml
 
 from geofence_ai import Catalog, Policy, discovery_report, jurisdiction, report
 from geofence_ai.cli import colorize, main, run
-from geofence_ai.constants import EU_COUNTRIES
+from geofence_ai.constants import APAC_COUNTRIES, EU_COUNTRIES
 from geofence_ai.report import text_report
 
 CATALOGS = Path(__file__).resolve().parents[2] / "catalogs"
@@ -49,13 +49,17 @@ def test_catalog_covers_provider_matrices_and_source_blockers():
         in {"australiaeast", "japaneast", "koreacentral", "southeastasia", "southindia"}
     ]
     assert azure_apac
-    assert all(item.processing.scope == "unknown" for item in azure_apac)
+    assert all(item.processing.countries == APAC_COUNTRIES for item in azure_apac)
 
     aws_unmapped = [
         item for item in catalog.search(provider="aws") if item.deployment_type == "GEO"
     ]
     assert aws_unmapped
-    assert all(item.processing.scope == "unknown" for item in aws_unmapped)
+    # Without published destinations, a request is only known to stay in its own geography.
+    geographies = {"us": ("US",), "ap": APAC_COUNTRIES}
+    assert all(
+        item.processing.countries == geographies[item.source_region[:2]] for item in aws_unmapped
+    )
 
     # Cells showing only "EOL: <date>" are available models with a scheduled retirement.
     sonnet = catalog.search("anthropic.claude-sonnet-4-5", provider="aws")
@@ -221,7 +225,8 @@ def test_discovery_cli_formats(capsys, monkeypatch, output):
             for item in value["matches"]
             for placement in item["placements"]
         )
-        assert value["unknown"]
+        # Every documented boundary is known, so fresh evidence leaves nothing unresolved.
+        assert value["unknown"] == []
         assert value["excluded"]
 
 

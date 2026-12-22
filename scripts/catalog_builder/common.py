@@ -7,9 +7,10 @@ from pathlib import Path
 from urllib.parse import quote, urlparse
 from urllib.request import Request, urlopen
 
-from geofence_ai.constants import EU_COUNTRIES
+from geofence_ai.constants import APAC_COUNTRIES, EU_COUNTRIES
 
 EU = EU_COUNTRIES
+APAC = APAC_COUNTRIES
 USER_AGENT = "geofence-ai-catalog-builder (+https://github.com/ElhoubeBrahim/geofence-ai)"
 
 

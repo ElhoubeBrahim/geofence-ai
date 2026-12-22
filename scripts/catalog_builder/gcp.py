@@ -143,14 +143,25 @@ def _processing(model: str, location: str, residency: set) -> tuple[dict, str]:
             "The data-residency matrix lists this location, but it has no country mapping in "
             "the catalog builder."
         )
-    return boundary(), (
-        "Endpoint availability is documented, but the data-residency matrix does not establish "
-        "a processing boundary for this model/location."
+    country = COUNTRIES.get(location)
+    # A multi-region checkmark also covers the single-region endpoints inside it.
+    if country == "US" and (model, "us") in residency:
+        return boundary("geography", ("US",)), _MULTI_REGION_DESCRIPTION
+    if country in EU and (model, "eu") in residency:
+        return boundary("geography", EU), _MULTI_REGION_DESCRIPTION
+    # Offered but not ticked: without a commitment, processing could happen anywhere.
+    return boundary("global"), (
+        "Google offers this model at this location, but its data-residency matrix does not commit "
+        "to processing there, so no country is guaranteed."
     )
 
 
 _RESIDENCY_DESCRIPTION = (
     "The data-residency matrix documents ML processing for this model and endpoint location."
+)
+_MULTI_REGION_DESCRIPTION = (
+    "The data-residency matrix marks the multi-region for this model, which also covers supported "
+    "single-region endpoints inside it."
 )
 
 

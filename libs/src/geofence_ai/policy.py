@@ -1,6 +1,6 @@
 from datetime import UTC, datetime, timedelta
 
-from .constants import EEA_COUNTRIES, EU_COUNTRIES
+from .constants import APAC_COUNTRIES, EEA_COUNTRIES, EU_COUNTRIES
 from .models import Boundary, Decision, Placement, Policy, Status
 
 
@@ -8,10 +8,9 @@ def jurisdiction(value: str) -> Boundary:
     name = value.upper()
     if name == "GLOBAL":
         return Boundary(scope="global")
-    if name in ("EU", "EEA"):
-        return Boundary(
-            scope="geography", countries=EU_COUNTRIES if name == "EU" else EEA_COUNTRIES
-        )
+    groups = {"EU": EU_COUNTRIES, "EEA": EEA_COUNTRIES, "APAC": APAC_COUNTRIES}
+    if name in groups:
+        return Boundary(scope="geography", countries=groups[name])
     if name == "UK":
         name = "GB"
     return Boundary(scope="region", countries=(name,))
@@ -54,7 +53,15 @@ def evaluate(placement: Placement, policy: Policy, *, now: datetime | None = Non
         if actual is None or required is None:
             continue
         if actual.scope == "unknown":
-            unknown.append(f"Unknown {kind} boundary")
+            # Countries on an unknown boundary are a known minimum: never enough to allow, but
+            # enough to block when one of them is outside the policy.
+            known = set(actual.countries) - set(required.countries)
+            if known and required.scope != "global":
+                blocked.append(
+                    f"{kind.capitalize()} may occur outside policy: {', '.join(sorted(known))}"
+                )
+            else:
+                unknown.append(f"Unknown {kind} boundary")
         elif required.scope == "global":
             allowed.append(f"Policy permits global {kind}")
         elif actual.scope == "global":

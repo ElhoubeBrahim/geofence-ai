@@ -1,6 +1,6 @@
 """Azure AI Foundry models sold directly by Azure: one availability matrix per deployment type."""
 
-from .common import EU, Context, boundary, placement, supported
+from .common import APAC, EU, Context, boundary, placement, supported
 from .html import row_text
 from .markdown import parse_tables
 
@@ -50,6 +50,20 @@ COUNTRIES = {
     "uaenorth": "AE",
 }
 
+# Standard and Regional Provisioned may process anywhere in the region's Azure geography. Only
+# these geographies span countries; every other one is the region's own country.
+# https://learn.microsoft.com/en-us/azure/reliability/regions-list
+GEOGRAPHIES = {
+    "northeurope": ("IE", "NL"),
+    "westeurope": ("IE", "NL"),
+    "eastasia": ("HK", "SG"),
+    "southeastasia": ("HK", "SG"),
+}
+
+# The EU Data Zone follows Microsoft's EU Data Boundary: the EU and the four EFTA countries.
+# https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn
+EU_DATA_BOUNDARY = (*EU, "CH", "IS", "LI", "NO")
+
 # Section heading in the documentation -> catalog deployment type.
 MODES = {
     "Global Standard": "GlobalStandard",
@@ -75,18 +89,25 @@ def _processing(heading: str, region: str) -> tuple[dict, str]:
             return boundary("geography", ("US",)), (
                 "US Data Zone processing stays within the United States."
             )
-        if country in EU:
-            return boundary("geography", EU), (
-                "EU Data Zone processing stays within EU member nations."
+        if country in EU_DATA_BOUNDARY:
+            return boundary("geography", EU_DATA_BOUNDARY), (
+                "EU Data Zone processing stays within the EU Data Boundary: EU and EFTA countries."
             )
-        return boundary(), (
-            "APAC Data Zone is documented only as any Asia Pacific nation; the schema cannot "
-            "represent that changing/undefined country set safely."
+        if country in APAC:
+            return boundary("geography", APAC), (
+                "APAC Data Zone processing can occur in any Asia Pacific region. Microsoft does not "
+                "list its countries, so every Asia Pacific country with a cloud region is recorded."
+            )
+        return boundary("unknown", (country,) if country else ()), (
+            "Microsoft does not document which Data Zone this region belongs to."
         )
-    processing = boundary("region", (country,)) if country else boundary()
+    if region in GEOGRAPHIES:
+        processing = boundary("geography", GEOGRAPHIES[region])
+    else:
+        processing = boundary("region", (country,)) if country else boundary()
     return processing, (
-        "Standard/regional deployment processing occurs in the Azure region associated with "
-        "the deployment."
+        "Standard/regional deployment processing stays within the Azure geography of the "
+        "deployment and can move between its regions."
     )
 
 

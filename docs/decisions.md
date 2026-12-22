@@ -77,6 +77,7 @@ datacenters.
 | --- | --- |
 | `EU` | The 27 EU member states. |
 | `EEA` | EU plus Iceland, Liechtenstein and Norway. |
+| `APAC` | Asia Pacific countries with an Azure, AWS or Google Cloud region: AU, HK, ID, IN, JP, KR, MY, NZ, SG, TH, TW. |
 | `UK` or `GB` | United Kingdom. |
 | `FR`, `CA`, … | That single country. |
 | `{scope: geography, countries: [FR, DE]}` | Exactly the listed countries. |
@@ -96,14 +97,17 @@ interprets marketing names at decision time.
 | Provider option | Boundary recorded |
 | --- | --- |
 | Any *global* deployment type, profile or endpoint | `global` |
-| Azure EU / US Data Zone | The 27 EU members / United States |
-| Azure APAC Data Zone | `unknown`: Microsoft does not publish a fixed country list |
-| Azure Standard and Regional Provisioned | The country of the deployment region |
+| Azure EU / US Data Zone | The [EU Data Boundary](https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn): the 27 EU members plus CH, IS, LI and NO / United States |
+| Azure APAC Data Zone | Every `APAC` country: Microsoft does not publish the zone's countries, so a single-country rule is blocked and an `APAC` rule passes |
+| Azure Standard and Regional Provisioned | The countries of the region's [Azure geography](https://learn.microsoft.com/en-us/azure/reliability/regions-list): NL and IE for West/North Europe, SG and HK for Southeast/East Asia, otherwise the region's own country |
 | AWS in-region | The country of the Region |
 | AWS geographic inference profile | The countries of every destination Region AWS publishes for that model and source Region |
-| AWS geographic profile without a published destination list | `unknown` |
-| GCP regional or multi-region endpoint | Country set from Google's data-residency table, else `unknown` |
+| AWS geographic profile without a published destination list | The caller's geography ([AWS keeps it there](https://docs.aws.amazon.com/bedrock/latest/userguide/geographic-cross-region-inference.html)): United States from a US Region, every `APAC` country from an Asia Pacific Region, else `unknown`, at least the source Region's country |
+| GCP regional or multi-region endpoint | Country set from Google's data-residency table, where a US or EU multi-region checkmark also covers the regions inside it. Offered but not ticked is `global`: Google gives no residency guarantee |
 | Storage, all clouds | `unknown` (see below) |
+
+An `unknown` boundary can still list countries: those where processing is known to be possible. They
+never make a placement `ALLOWED`, but one outside your policy makes it `BLOCKED`.
 
 Each translation is stored as a dated evidence entry with its source URL, so every decision
 links back to the provider's documentation. See [provider catalog notes](providers.md) for the
@@ -116,8 +120,8 @@ boundary from current documentation. Common causes:
 
 - **Old catalog.** Evidence older than `max_age_days`. Run `geofence init --refresh`. Raising
   `--max-age-days` accepts older evidence but does not make it newer.
-- **The provider does not document the boundary**, for example Azure APAC Data Zone, or many GCP
-  locations missing from Google's residency tables.
+- **The boundary could not be read**, for example a new provider region that the catalog builder does
+  not map to a country yet.
 - **The model is not in the catalog.** Absence from the catalog never proves a model is
   unavailable.
 - **A storage rule was set.** Storage depends on how you configure your own resources, so no

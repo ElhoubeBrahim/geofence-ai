@@ -37,7 +37,9 @@ def parser() -> argparse.ArgumentParser:
     check.add_argument("--policy", type=Path)
     check.add_argument("--cloud", action="append", choices=("azure", "aws", "gcp"))
     check.add_argument("--model", action="append")
-    check.add_argument("--jurisdiction", help="Processing boundary: EU, EEA, UK, GLOBAL or country")
+    check.add_argument(
+        "--jurisdiction", help="Processing boundary: EU, EEA, APAC, UK, GLOBAL or country"
+    )
     check.add_argument("--storage", help="Optional storage boundary")
     check.add_argument("--max-age-days", type=int)
     check.add_argument("--format", choices=("text", "json", "yaml"), default="text")

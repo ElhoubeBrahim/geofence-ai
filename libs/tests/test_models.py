@@ -23,11 +23,11 @@ def catalog():
 
 
 def test_shared_name_resolves_to_each_cloud_id(catalog):
-    assert catalog.resolve("claude-sonnet-4-5") == {
-        "aws": ("anthropic.claude-sonnet-4-5-20250929-v1:0",),
-        "gcp": ("claude-sonnet-4-5",),
+    assert catalog.resolve("claude-sonnet-4-6") == {
+        "aws": ("anthropic.claude-sonnet-4-6",),
+        "gcp": ("claude-sonnet-4-6",),
     }
-    assert set(catalog.resolve("llama-3.3-70b-instruct")) == {"azure", "aws", "gcp"}
+    assert set(catalog.resolve("grok-4.6")) == {"azure", "aws", "gcp"}
 
 
 def test_cloud_specific_id_stays_on_its_cloud(catalog):
@@ -37,20 +37,20 @@ def test_cloud_specific_id_stays_on_its_cloud(catalog):
 
 
 def test_search_matches_shared_names(catalog):
-    providers = {item.provider for item in catalog.search("claude-sonnet-4-5")}
+    providers = {item.provider for item in catalog.search("claude-sonnet-4-6")}
     assert providers == {"aws", "gcp"}
 
 
 def test_report_groups_results_by_requested_name(catalog):
-    policy = Policy(models=("claude-sonnet-4-5",), processing=jurisdiction("EU"))
+    policy = Policy(models=("claude-sonnet-4-6",), processing=jurisdiction("EU"))
     value = report(catalog, policy, now=NOW)
     clouds = {item["placement"]["provider"] for item in value["results"]}
     assert clouds == {"aws", "gcp"}
-    assert set(value["model_statuses"]) == {"claude-sonnet-4-5"}
-    assert value["model_resolution"]["claude-sonnet-4-5"]["gcp"] == ["claude-sonnet-4-5"]
-    assert all(item["model"] == "claude-sonnet-4-5" for item in value["results"])
+    assert set(value["model_statuses"]) == {"claude-sonnet-4-6"}
+    assert value["model_resolution"]["claude-sonnet-4-6"]["gcp"] == ["claude-sonnet-4-6"]
+    assert all(item["model"] == "claude-sonnet-4-6" for item in value["results"])
     # GCP europe-west1 keeps processing in Belgium, so the model is usable under the policy.
-    assert value["model_statuses"]["claude-sonnet-4-5"] == "ALLOWED"
+    assert value["model_statuses"]["claude-sonnet-4-6"] == "ALLOWED"
 
 
 def test_unknown_name_gets_suggestions(catalog):

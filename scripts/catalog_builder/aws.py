@@ -3,7 +3,7 @@
 import re
 from pathlib import Path
 
-from .common import Context, boundary, placement, supported
+from .common import APAC, Context, boundary, placement, supported
 from .html import row_text
 from .markdown import parse_tables
 
@@ -147,11 +147,31 @@ def _entries(column, region, endpoint, geo_map, global_ids, caption, unmapped_ge
             )
         if entries:
             return entries
+        country = COUNTRIES.get(region)
+        if country == "US":
+            return [
+                (
+                    "GEO",
+                    boundary("geography", ("US",)),
+                    "The linked model card does not publish destination Regions, but AWS documents "
+                    "that a geographic inference request made within the US is kept within the AWS "
+                    "Regions in the US.",
+                )
+            ]
+        if country in APAC:
+            return [
+                (
+                    "GEO",
+                    boundary("geography", APAC),
+                    "The linked model card does not publish destination Regions, but AWS documents "
+                    "that geographic inference stays within its geography, here Asia Pacific.",
+                )
+            ]
         unmapped_geo.append(f"{caption} from {region}")
         return [
             (
                 "GEO",
-                boundary(),
+                boundary("unknown", (country,) if country else ()),
                 "The consolidated matrix marks geographic inference as supported, but the linked "
                 "model card does not publish a matching source-to-destination profile mapping. "
                 "Processing is therefore unknown.",
