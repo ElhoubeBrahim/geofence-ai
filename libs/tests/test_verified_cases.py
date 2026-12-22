@@ -35,4 +35,6 @@ def test_verified_case(catalog, case):
     policy = policy_for(case)
     # With models the case is a check; without, it is a search across the catalog.
     value = report(catalog, policy) if policy.models else discovery_report(catalog, policy)
-    assert value["status"] == case["expected"], value["summary"]
+    assert value["status"] == case["expected"], (
+        f"{value['summary']}; docs say: {case.get('why')} {case.get('sources')}"
+    )

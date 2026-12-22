@@ -49,9 +49,10 @@ by committing and pushing them to the chosen repository revision before download
 ## Fixing a wrong decision
 
 When a result disagrees with the provider's documentation, fix the catalog builder or the
-evaluator, then add the case to `tests/fixtures/verified-cases.json`. See
-[the fixtures guide](tests/fixtures/README.md). The case then runs on every test run and every
-catalog refresh.
+evaluator, then record what the documentation says: one placement in
+`tests/fixtures/verified-placements.json`, or a whole `check` or `search` answer in
+`tests/fixtures/verified-cases.json`. See [the fixtures guide](tests/fixtures/README.md). The
+row then runs on every test run and every catalog refresh.
 
 ## Refreshing catalogs
 

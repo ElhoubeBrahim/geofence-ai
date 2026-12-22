@@ -1,0 +1,104 @@
+{
+  "placements": [
+    {
+      "provider": "azure",
+      "model": "gpt-4.1-mini",
+      "region": "westeurope",
+      "deployment_type": "Standard",
+      "offered": true,
+      "processing": ["IE", "NL"],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+        "https://azure.microsoft.com/en-us/explore/global-infrastructure/data-residency/"
+      ],
+      "quote": "Prompts and responses are processed within the customer-specified Azure geography and might be processed between regions within that geography for operational purposes.",
+      "notes": "Draft. Confirm which countries the Europe geography holds (data residency chart). The catalog has NL only.",
+      "verified_at": null
+    },
+    {
+      "provider": "azure",
+      "model": "gpt-4o",
+      "model_version": "2024-11-20",
+      "region": "westeurope",
+      "deployment_type": "RegionalProvisionedManaged",
+      "offered": true,
+      "processing": ["IE", "NL"],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types"
+      ],
+      "quote": "Standard and Regional Provisioned types: Prompts and responses are processed within the customer-specified Azure geography",
+      "notes": "Draft. Same geography rule as Standard. The catalog has NL only.",
+      "verified_at": null
+    },
+    {
+      "provider": "azure",
+      "model": "gpt-4.1-mini",
+      "region": "westeurope",
+      "deployment_type": "DataZoneStandard",
+      "offered": true,
+      "processing": ["EU", "CH", "IS", "LI", "NO"],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+        "https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn"
+      ],
+      "quote": "The EU Data Zone follows the Azure EU Data Boundary, which can include European Free Trade Association (EFTA) countries",
+      "notes": "Draft. The EU Data Boundary is the EU plus Liechtenstein, Iceland, Norway and Switzerland. The catalog has the EU only.",
+      "verified_at": null
+    },
+    {
+      "provider": "azure",
+      "model": "gpt-5",
+      "region": "westeurope",
+      "deployment_type": "DataZoneStandard",
+      "offered": true,
+      "processing": ["EU", "CH", "IS", "LI", "NO"],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+        "https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn"
+      ],
+      "quote": "The EU Data Zone follows the Azure EU Data Boundary",
+      "notes": "Draft. Same rule as the gpt-4.1-mini row; check that gpt-5 is offered as Data Zone Standard in westeurope.",
+      "verified_at": null
+    },
+    {
+      "provider": "azure",
+      "model": "gpt-4.1-mini",
+      "region": "westeurope",
+      "deployment_type": "GlobalStandard",
+      "offered": true,
+      "processing": "GLOBAL",
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types"
+      ],
+      "quote": "Global types: May be processed in any Azure region",
+      "notes": "Draft.",
+      "verified_at": null
+    },
+    {
+      "provider": "azure",
+      "model": "gpt-5",
+      "region": "westeurope",
+      "deployment_type": "GlobalBatch",
+      "offered": true,
+      "processing": "GLOBAL",
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types"
+      ],
+      "quote": "Global types: May be processed in any Azure region",
+      "notes": "Draft.",
+      "verified_at": null
+    },
+    {
+      "provider": "azure",
+      "model": "gpt-5",
+      "region": "westeurope",
+      "deployment_type": "Standard",
+      "offered": false,
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability"
+      ],
+      "notes": "Draft. Check that the Standard availability table has no westeurope entry for gpt-5.",
+      "verified_at": null
+    }
+  ]
+}
