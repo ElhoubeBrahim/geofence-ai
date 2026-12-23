@@ -8,10 +8,10 @@ Reports distinguish the entry region from the processing boundary and include su
 
 ## Quick start
 
-Requires Python 3.11+. From the repository root:
+Requires Python 3.11+.
 
 ```sh
-python -m pip install ./libs
+pip install geofence-ai
 geofence init
 geofence search --jurisdiction EU
 ```
