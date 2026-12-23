@@ -19,6 +19,12 @@ classifiers = [
 [project.optional-dependencies]
 dev = ["pytest>=8,<9", "ruff>=0.11,<1", "pre-commit>=4,<5"]
 
+[project.urls]
+Homepage = "https://github.com/ElhoubeBrahim/geofence-ai"
+Documentation = "https://github.com/ElhoubeBrahim/geofence-ai/blob/main/docs/usage.md"
+Changelog = "https://github.com/ElhoubeBrahim/geofence-ai/blob/main/CHANGELOG.md"
+Issues = "https://github.com/ElhoubeBrahim/geofence-ai/issues"
+
 [project.scripts]
 geofence = "geofence_ai.cli:main"
 

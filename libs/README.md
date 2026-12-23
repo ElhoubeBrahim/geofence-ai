@@ -9,7 +9,7 @@ geofence search --jurisdiction EU --format text
 geofence check --cloud gcp --model gemini-3.8-flash --jurisdiction EU --format json
 ```
 
-See the [CLI reference](../docs/usage.md) for command options, policy files and report formats.
+See the [CLI reference](https://github.com/ElhoubeBrahim/geofence-ai/blob/main/docs/usage.md) for command options, policy files and report formats.
 
 ## Python API
 
@@ -36,4 +36,4 @@ plus `models.json` when present. `Catalog.resolve(name)` maps a shared model nam
 each cloud's model IDs; policies may use shared names in `Policy.models`.
 Downloaded snapshots include repository commit provenance, without changing evidence dates.
 
-See [policy documentation](../docs/usage.md) and [coverage](../docs/providers.md).
+See [policy documentation](https://github.com/ElhoubeBrahim/geofence-ai/blob/main/docs/usage.md) and [coverage](https://github.com/ElhoubeBrahim/geofence-ai/blob/main/docs/providers.md).
